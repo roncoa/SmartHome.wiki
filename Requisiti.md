@@ -7,6 +7,7 @@
 
 ## Requisiti software
 * [Arduino IDE](https://www.arduino.cc/en/Main/Software) 
+
 [configurazione di Arduino IDE](Arduino-IDE) 
 
 ## Altri requisiti 
