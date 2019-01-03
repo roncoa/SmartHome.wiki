@@ -1,16 +1,12 @@
-## Download di Arduino IDE
-- Download Arduino IDE from https://www.arduino.cc/en/Main/Software
+## Download e installazione di Arduino IDE
+- Download Arduino IDE da https://www.arduino.cc/en/Main/Software
 
-## Installazione di Arduino IDE
-- Windows: Unzip the installation file to a known folder.
-- Mac: Move the .app file into your Applications folder. 
-
-### Install ESP8266 board software
-- Open Arduino IDE and select ``File`` → ``Preferences`` (``Arduino`` → ``Preferences`` on Mac) and add the following text for field *Additional Boards Manager URLs:* ``http://arduino.esp8266.com/stable/package_esp8266com_index.json`` and select *OK*.
+### Installazione ESP8266 board software
+- Aprire Arduino IDE and selezionare ``File`` → ``Preferences`` e aggiungere il seguente testo al campo *Additional Boards Manager URLs:* ``http://arduino.esp8266.com/stable/package_esp8266com_index.json`` and select *OK*.
 - Open ``Tools`` → ``Boards...`` → ``Boards Manager...`` and scroll down and click on *esp8266 by ESP8266 Community*. Click the *Install* button to download and install the latest ESP8266 board software. Select *Close*.
 
 ## Download SmartHome 
-- Download the latest SmartHome release Source code from https://github.com/roncoa /SmartHome/releases and unzip to another known folder. 
+- Download the latest SmartHome release Source code from https://github.com/roncoa/SmartHome/releases and unzip to another known folder. 
 
 ### Copy files
 #### ESP8266 Board version **before** 2.4.x
