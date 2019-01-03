@@ -1,6 +1,6 @@
-[**Home SmartHome**](https://github.com/roncoa/SmartHome/wiki)
+[**Home**](https://github.com/roncoa/SmartHome/wiki)
 
-**Iniziarecon SmartHome**
+**Iniziare con SmartHome**
 - [**Requisiti**](Requisiti)
 - [**Installazione e configurazione di Arduino IDE**](Arduino-IDE)
 - [**Download sorgenti SmartHome**](Download)
