@@ -1,1 +1,1 @@
-[Home](https://github.com/roncoa/SmartHome) | [Wiki](https://github.com/roncoa/SmartHome/wiki) |
+[Home](https://github.com/roncoa/SmartHome) | [Wiki](https://github.com/roncoa/SmartHome/wiki) 
