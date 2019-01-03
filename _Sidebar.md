@@ -4,7 +4,7 @@
 - [**Requisiti**](Requisiti)
 - [**Installazione e configurazione di Arduino IDE**](Arduino-IDE)
 - [**Download sorgenti SmartHome**](Download)
-
+- [**Caricare SmartHome su un dispositivo**](Upload_firmware)
 
 **Upload tools**
 
