@@ -1,4 +1,4 @@
-[**Home**](https://github.com/roncoa/SmartHome/wiki)
+[**Home SmartHome**](https://github.com/roncoa/SmartHome/wiki)
 
 **iniziare**
 - [**Requisiti**](Requisiti)
