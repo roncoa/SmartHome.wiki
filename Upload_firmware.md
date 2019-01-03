@@ -2,7 +2,7 @@
 Aprire Arduino IDE e selezionare il file *SmartHome_vxx.ino* dalla cartella dove sono stati scompattati i sorgenti.
 - Compilare SmartHome con ``Sketch`` - ``Verifica/Compila``.
 
-## Caricamento di SmartHome sul dispositivo
+## Caricare SmartHome sul dispositivo
 Arduino IDE utilizza l'interfaccia seriale per caricare il firmware sul dispositivo. Su Windows queste interfacce sono denominate COM1, COM2 ecc. Su Linux queste interfacce sono chiamate /dev/ttyUSB0, /dev/ ttyUSB1 ecc.
 Prima di utilizzare l'upload di Arduino IDE, assicurarsi di sapere a quale interfaccia seriale è collegato il dispositivo.
 
