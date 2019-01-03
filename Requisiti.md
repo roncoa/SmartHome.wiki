@@ -6,9 +6,8 @@
   * O dispositivi come NodeMCU o Wemos D1, che hanno a bordo un connettore USB 
 
 ## Requisiti software
- [Arduino IDE](https://www.arduino.cc/en/Main/Software)
-
-See the [Arduino IDE](Arduino-IDE) link in the right hand menu.
+* [Arduino IDE](https://www.arduino.cc/en/Main/Software)
+[configurazione diArduino IDE](Arduino-IDE) 
 
 ## Altri requisiti 
 
