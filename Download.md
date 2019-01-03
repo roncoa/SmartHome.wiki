@@ -11,22 +11,21 @@
 
 
 ## Compilare SmartHome
-Apri Arduino IDE e seleziona il file *SmartHome_vxx.ino* dalla cartella dove sono stati scompattati i sorgenti.
+Aprire Arduino IDE e selezionare il file *SmartHome_vxx.ino* dalla cartella dove sono stati scompattati i sorgenti.
 - Compilare SmartHome con ``Sketch`` - ``Verifica/Compila``.
 
-## Upload di SmartHome al dispositivo
+## Caricamento di SmartHome sul dispositivo
 Arduino IDE utilizza l'interfaccia seriale per caricare il firmware sul dispositivo. Su Windows queste interfacce sono denominate COM1, COM2 ecc. Su Linux queste interfacce sono chiamate /dev/ttyUSB0, /dev/ ttyUSB1 ecc.
-
 Prima di utilizzare l'upload di Arduino IDE, assicurarsi di sapere a quale interfaccia seriale è collegato il dispositivo.
 
-### Mettere il dispositivo in firmware upload mode
+### Mettere il dispositivo in modalità di caricamento firmware
 Quando si esegue un caricamento del firmware, utilizzare l'alimentazione fornita dall'interfaccia seriale (tipo FTDI).
 
-- Mettere il dispositivo in modalità di caricamento del firmware collegando il pin GPIO0 a GND.
-- Collegare l'interfaccia seriale del PC al dispositivo mentre GPIO0 è a Gnd.
+- Mettere il dispositivo in modalità di caricamento firmware collegando il pin GPIO0 a GND.
+- Collegare l'interfaccia seriale del PC al dispositivo mentre GPIO0 è a GND.
 
 
-### Esegui il caricamento seriale
+### Eseguire il caricamento seriale
 - Selezione la porta seriale corretta nell'IDE di Arduino tramite ``Strumenti`` - ``Porta: "COMx" ``.
 - Caricare il firmware compilato con `` Sketch`` - ``Carica``.
 
