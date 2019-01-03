@@ -15,5 +15,7 @@ See the [Arduino IDE](https://github.com/arendst/Sonoff-Tasmota/wiki/Arduino-IDE
 * Un MQTT broker
   * servizi online come per esempio cloudmqtt.com
   * servizi locali come per esempio Mosquitto installato du Raspberry 
-* Un client MQTT per interagire con il modulo (Desktop Client, Android App, Home Automation Software, ...)
-
+* Un client MQTT per interagire con il modulo 
+  * app Android 
+  * software di home-automation come per esempio Home assistant 
+  * client vari
