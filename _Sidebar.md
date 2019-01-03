@@ -2,8 +2,8 @@
 
 **iniziare**
 - [**Requisiti**](Requisiti)
-- [**Arduino IDE**](Arduino-IDE)
-- [**Download SmartHome**](Download)
+- [**Installazione e configurazione di Arduino IDE**](Arduino-IDE)
+- [**Download sorgenti SmartHome**](Download)
 
 
 **Upload tools**
