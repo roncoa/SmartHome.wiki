@@ -8,7 +8,7 @@
 ## Requisiti software
  [Arduino IDE](https://www.arduino.cc/en/Main/Software)
 
-See the [Arduino IDE](https://github.com/arendst/Sonoff-Tasmota/wiki/Arduino-IDE) link in the right hand menu.
+See the [Arduino IDE](Arduino-IDE) link in the right hand menu.
 
 ## Altri requisiti 
 
