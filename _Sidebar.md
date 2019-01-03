@@ -3,7 +3,7 @@
 **Getting Started**
 - [**Requisiti**](Requisiti)
 - [**Preparazione hardware**](Preparazione-hardware)
-- [**Upload**](Upload)
+- [**Download SmartHome**](Download)
 - [**First Steps**](Initial-Configuration)
 
 **Upload tools**
