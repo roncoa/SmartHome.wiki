@@ -1,5 +1,4 @@
 ## Requisiti hardware
-
 * Un dispositivo con ESP8266. 
 * Un convertitore USB-Seriale di buona qualità che può fornire 3.3V per alimentare il dispositivo.
   * CH340G o FTDI USB-to-Serial
@@ -9,7 +8,6 @@
 * [Arduino IDE](https://www.arduino.cc/en/Main/Software) ([configurazione](Arduino-IDE))
 
 ## Altri requisiti 
-
 * Un MQTT broker
   * servizi online come per esempio cloudmqtt.com
   * servizi locali come per esempio Mosquitto installato du Raspberry 
