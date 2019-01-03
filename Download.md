@@ -1,24 +1,13 @@
 ## Download SmartHome 
 - Scaricare l'ultima versione di _SmartHome_ da https://github.com/roncoa/SmartHome/releases e scomprimerla in una cartella. 
+- Scaricare anche le librerie (libraries.zip). 
 
-### Copy files
-#### ESP8266 Board version **before** 2.4.x
-- If not available copy from the Tasmota release Source code folder *arduino\version 2.3.0\tools\sdk\ld* file *eagle.flash.1m0.ld* to Arduino IDE folder *portable\packages\esp8266\hardware\esp8266\2.3.0\tools\sdk\ld*.
-- Replace in Arduino IDE folder *portable\packages\esp8266\hardware\esp8266\2.3.0* file *boards.txt* with the Tasmota Source code file *arduino\version 2.3.0\boards.txt*.
 
-#### ESP8266 Board version 2.4.2
-Remove default compile options for floating point ``printf`` and ``scanf`` which are not being used by Tasmota and save 15k code space.
-- Replace in Arduino IDE folder *portable\packages\esp8266\hardware\esp8266\2.4.2* file *platform.txt* with the Tasmota Source code file *arduino\version 2.4.2\platform.txt*.
-
-#### ESP8266 Board version 2.5.0
-Remove default compile options for floating point ``printf`` and ``scanf`` which are not being used by Tasmota and save 15k code space. Remove default exceptions code from Tasmota save 60k code space 
-- Replace in Arduino IDE folder *portable\packages\esp8266\hardware\esp8266\2.5.0* file *platform.txt* with the Tasmota Source code file *arduino\version 2.5.0\platform.txt*. 
-
-#### For all versions
-- Copy all files from the Tasmota release Source code folder *lib* into your *sketchbook\libraries* folder.
-- About the issue of missing header files and/or libraries while compiling that users had, it is possible that the library folder is in the wrong place. That issue can be happen if you installed your Arduino IDE in a virtual environment. This came up after some tests (6) of an installation in `VM-Ware Workstation 14 Pro - 14.1.1 build-7528167` with not all current updates from VM-Ware. The library folder was placed in **/portable/libraries** and not in **/portable/sketchbook/libraries**. We can't say why that happens but there is the possibilty. So please check it when you get compile errors with missing header files and/or libaries. After updating VM-Ware and a new installation of Arduino IDE 1.8.8 the issue was gone. The installation of Arduino IDE 1.8.8 on windows 7 pro were 100% ok without any issue.
-- Copy the Tasmota release Source code folder *sonoff* to your *sketchbook*.
-- Note: your *sketchbook* location can be found in the Arduino IDE preferences, default on the Mac is ``~/Documents/Arduino``.
+#### Per tutte le versioni
+- Copiare tutto il contenuto dalla cartella *libraries* nella cartella *sketchbook/libraries* (di solito è in Documenti/Arduino/libraries).
+- Per quanto riguarda la mancanza di file di intestazione e / o librerie durante la compilazione degli utenti, è possibile che la cartella della libreria si trovi nel posto sbagliato. Questo problema può verificarsi se hai installato il tuo IDE Arduino in un ambiente virtuale. Ciò è emerso dopo alcuni test (6) di un'installazione in `VM-Ware Workstation 14 Pro - 14.1.1 build-7528167` con non tutti gli aggiornamenti correnti di VM-Ware. La cartella della libreria è stata collocata in ** / portable / libraries ** e non in ** / portable / sketchbook / library **. Non possiamo dire perché ciò accada ma c'è la possibilità. Quindi per favore controllalo quando ricevi errori di compilazione con i file di intestazione e / o le librerie mancanti. Dopo aver aggiornato VM-Ware e una nuova installazione di Arduino IDE 1.8.8 il problema era sparito. L'installazione di Arduino IDE 1.8.8 su Windows 7 pro è stata ok al 100% senza alcun problema.
+- Copia la cartella del codice sorgente della release Tasmota * sonoff * nel tuo * sketchbook *.
+- Nota: la tua posizione * sketchbook * può essere trovata nelle preferenze IDE di Arduino, l'impostazione predefinita su Mac è `` ~ / Documents / Arduino``.
 
 ## Configure Arduino IDE
 
