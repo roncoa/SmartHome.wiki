@@ -1,12 +1,13 @@
 [**Home**](https://github.com/roncoa/SmartHome/wiki)
 
-**Getting Started**
+**iniziare**
 - [**Requisiti**](Requisiti)
+- [**Arduino IDE**](Arduino-IDE)
 - [**Download SmartHome**](Download)
-- [**First Steps**](Initial-Configuration)
+
 
 **Upload tools**
-- [**Arduino IDE**](Arduino-IDE)
+
 
 **Usage**
 - [**Supported Commands**](Commands)
