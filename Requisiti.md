@@ -2,13 +2,11 @@
 
 * Un dispositivo con ESP8266. 
 * Un convertitore USB-Seriale di buona qualità che può fornire 3.3V per alimentare il dispositivo.
-  * CH340G o FTDI USB-to-Serial Convertitore/Progtammatore
+  * CH340G o FTDI USB-to-Serial
   * O dispositivi come NodeMCU o Wemos D1, che hanno a bordo un connettore USB 
 
 ## Requisiti software
-* [Arduino IDE](https://www.arduino.cc/en/Main/Software) 
-
-[configurazione di Arduino IDE](Arduino-IDE) 
+* [Arduino IDE](https://www.arduino.cc/en/Main/Software) ([configurazione](Arduino-IDE))
 
 ## Altri requisiti 
 
