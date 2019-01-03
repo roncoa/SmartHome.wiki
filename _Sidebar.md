@@ -1,7 +1,7 @@
 [**Home**](https://github.com/roncoa/SmartHome/wiki)
 
 **Getting Started**
-- [**Prerequisiti**](Prerequisiti)
+- [**Requisiti**](Prerequisiti)
 - [**Preparazione hardware**](Preparazione-hardware)
 - [**Upload**](Upload)
 - [**First Steps**](Initial-Configuration)
