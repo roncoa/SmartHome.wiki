@@ -1,6 +1,4 @@
-[**Home**](https://github.com/roncoa/SmartHome/wiki)  
-[**Theo's Tasmota Tips**](Theo's-Tasmota-Tips)  
-[**What's New**](What's-New) 
+[**Home**](https://github.com/roncoa/SmartHome/wiki)
 
 **Getting Started**
 - [**Prerequisite**](Prerequisite)
