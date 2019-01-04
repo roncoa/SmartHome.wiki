@@ -25,7 +25,4 @@
 **Integrazione Home assistant**
 - [**Tapparella**](HA_Tapparella)
 - [**Interruttore**](HA_Interruttore)
-- [**Impulso**](HA_Impulso)
-- [**Temporizzatore**](HA_Temporizzatore)
 - [**Termostato**](HA_Termostato)
-- [**Sensore**](HA_Sensore)
