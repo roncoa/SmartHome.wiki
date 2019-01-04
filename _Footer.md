@@ -1,1 +1,1 @@
-[Home](https://github.com/roncoa/SmartHome) | [Wiki](https://github.com/roncoa/SmartHome/wiki) 
+[Home](https://github.com/roncoa/SmartHome) | [Wiki](https://github.com/roncoa/SmartHome/wiki) | [![GitHub download](https://img.shields.io/github/downloads/roncoa/smarthome/total.svg)](https://github.com/roncoa/smarthome/releases/latest)
