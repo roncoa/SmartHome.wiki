@@ -1,6 +1,6 @@
 # _SmartHome_: Casa domotica per _ESP8266_ basato sul protocollo _MQTT_
 
-_**SmartHome**_ è un firmware alternativo per dispositivi basati sul _microcontrollore ESP8266_ scritto per Arduino IDE.  
+_**SmartHome**_ è un firmware  per dispositivi basati sul _microcontrollore ESP8266_ scritto per Arduino IDE.  
 Il progetto _**SmartHome**_ ha lo scopo di realizzare dei moduli domotici a basso costo per rendere "intelligente" la casa.  
 La logica del progetto è divisa in moduli ed ogni modulo ha la propria logica di funzionamento e gestisce i GPIO (ingressi ed uscite) ad esso collegati.  
 I moduli sono: modulo tapparella, interruttore, termostato, impulso, temporizzatore e sensore.  
