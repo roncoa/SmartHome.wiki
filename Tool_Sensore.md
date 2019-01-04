@@ -1,1 +1,1 @@
-![tool](https://raw.githubusercontent.com/wiki/roncoa/SmartHome/Immagini/tool_sensoree.jpg)
+![tool](https://raw.githubusercontent.com/wiki/roncoa/SmartHome/Immagini/tool_sensore.jpg)
