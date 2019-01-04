@@ -23,6 +23,7 @@ Nella prima pagina, bisogna inserire alcuni dati fondamentali per il corretto fu
 
 * Topic generali  
   - Will_topic 
+    - la
   - OTAhostname  
 
 * GPIO generali
