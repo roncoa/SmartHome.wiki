@@ -5,7 +5,7 @@ La logica del progetto è divisa in moduli ed ogni modulo ha la propria logica d
 I moduli sono: modulo tapparella, interruttore, termostato, impulso, temporizzatore e sensore.  
 Su ogni singolo ESP8266, si possono caricare più moduli, anche dello stesso tipo, basta che abbiano tutti un _topic_ diverso (ad esempio: "tapparella/sala", "tapparella/cucina", "tapparella/bagno", ecc.) .
 
-Ogni modulo comunica attraverso il protocollo MQTT con il broker, che puo' essere locale (LAN) o remoto (internet).  
+Ogni modulo comunica attraverso il protocollo [MQTT](MQTT) con il broker, che puo' essere locale (LAN) o remoto (internet).  
 Per interagire con i singoli moduli (contraddistinti da un topic MQTT univoco), bisogna inviargli specifici comandi facendogli compiere operazioni specifiche del modulo o interrogandolo. Il modulo risponderà sul topic "_TopicModulo_/ack".  
 
 Piccolo video di esempio [QUI](https://www.youtube.com/watch?v=1_ZGrr2Y1Ds)  
