@@ -5,4 +5,4 @@
   - per escludere i bottoni dalla compilazione, deflaggare quello interessato
 
 GPIO_stato serve solo per verificare la presenza rete con un eventuale sensore. 
-Per il 99% dei casi, nel campo gpio_stato vs messo lo stesso valore messo in gpio_relè
+Per il 99% dei casi, nel campo GPIO_stato vs messo lo stesso valore messo in GPIO_relè
