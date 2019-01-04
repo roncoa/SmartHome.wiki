@@ -2,7 +2,7 @@ Per poter compilare correttamente SmartHome, Arduino IDE necessita del file _Sma
 Per crearlo, bisogna utilizzare il tool _SmartHome_vXX_tool.jar_ (file java eseguibile presente nella cartella dei sorgenti).
 Con Java installato, basta fare doppio click sul file per avviarlo.
 
-![tool](https://user-images.githubusercontent.com/19438993/50686331-3c1adc00-101d-11e9-9a68-b59243fa54fe.jpg)
+![tool](https://raw.githubusercontent.com/wiki/roncoa/SmartHome/Immagini/tool.jpg)
 
 Nella prima pagina, bisogna inserire alcuni dati fondamentali per il corretto funzionamento del firmware:
 * Numero dei nodi da utilizzare nell'ESP da programmare
