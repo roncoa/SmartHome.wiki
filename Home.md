@@ -6,8 +6,7 @@ I moduli sono: modulo tapparella, interruttore, termostato, impulso, temporizzat
 Su ogni singolo ESP8266, si possono caricare più moduli, anche dello stesso tipo, basta che abbiano tutti un _topic_ diverso (ad esempio: "tapparella/sala", "tapparella/cucina", "tapparella/bagno", ecc.) .
 
 Ogni modulo comunica attraverso il protocollo MQTT con il broker, che puo' essere locale (LAN) o remoto (internet).  
-Per interagire con i singoli moduli (contraddistinti da un topic MQTT univoco), bisogna mandare ad esso specifici comandi.   
-Inviando i comandi al modulo (topic), si interagisce con esso, facendogli fare delle operazioni o interrogandolo. Il modulo risponderà sul topic "_TopicModulo_/ack".  
+Per interagire con i singoli moduli (contraddistinti da un topic MQTT univoco), bisogna inviargli specifici comandi facendogli compiere operazioni specifiche del modulo o interrogandolo. Il modulo risponderà sul topic "_TopicModulo_/ack".  
 
 Piccolo video di esempio [QUI](https://www.youtube.com/watch?v=1_ZGrr2Y1Ds)  
 A breve sarà disponibile nel Google Play un [applicazione](https://play.google.com/store/apps/details?id=roncoa.SmartHome) Android dalla quale è possibile gestire tutti i vari moduli.  
