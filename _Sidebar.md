@@ -4,8 +4,8 @@
 - [**Requisiti**](Requisiti)
 - [**Installazione e configurazione di Arduino IDE**](Arduino-IDE)
 - [**Download e installazione sorgenti SmartHome e librerie**](Download)
-- [**Tool di configurazione SmartHome**](Tool)
-- [**Caricare SmartHome su un dispositivo**](Upload_firmware)
+- [**Configurazione SmartHome col il tool**](Tool)
+- [**Caricaremento di SmartHome sul dispositivo**](Upload_firmware)
 
 **Nodi SmartHome**
 - [**Tapparella**](Tapparella)
