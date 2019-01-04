@@ -9,8 +9,8 @@
 
 ## Altri requisiti 
 * Un broker [MQTT](MQTT)
-  * servizi online come per esempio cloudmqtt.com
-  * servizi locali come per esempio Mosquitto installato du Raspberry 
+  * online come per esempio il sevizio free offerto da cloudmqtt.com
+  * locale come per esempio Mosquitto installato su Raspberry 
 * Un client MQTT per interagire con il modulo 
   * app Android 
   * software di home-automation come per esempio Home assistant 
