@@ -1,4 +1,8 @@
-## Modulo "tapparella"
+## Modulo "tapparella"  
+
+Documentazione under condtruction  
+
+
 Il modulo "tapparella" serve per comandare tapparelle o serrande.  
 Ad esso sono collegati:
 * 2 GPIO usati per comandare 2 relè per il movimento della tapparella (SU/GIU).  
