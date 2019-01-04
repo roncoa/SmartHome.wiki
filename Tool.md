@@ -22,9 +22,8 @@ Nella prima pagina, bisogna inserire alcuni dati fondamentali per il corretto fu
   - OTA abilita/disabilita l'aggiornamento OTA  
 
 * Topic generali  
-  - Will_topic 
-    - la
-  - OTAhostname  
+  - Will_topic - lasciare vuoto
+  - OTAhostname - lasciare vuoto  
 
 * GPIO generali
   - Status_led
