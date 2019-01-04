@@ -3,8 +3,16 @@ Per crearlo, bisogna utilizzare il tool _SmartHome_vXX_tool.jar_ (file java eseg
 Con Java installato, basta fare doppio click sul file per avviarlo.  
 
 Nella prima pagina, bisogna inserire alcuni dati fondamentali per il corretto funzionamento del firmware:
-* Dati della rete WiFi
-* Dati del broker MQTT
-* Numero dei nodi da utilizzare 
 
-<img src="https://github.com/roncoa/SmartHome.wiki/Immagini/IMG_0149.JPG" width="250" align="right" />
+* Numero dei nodi da utilizzare 
+* Dati della rete WiFi
+  - ssid
+  - password
+* Dati del broker MQTT
+  - mqtt_server
+  - mqtt_user
+  - mqtt_password
+  - mqtt_port
+
+
+![tool](https://user-images.githubusercontent.com/19438993/50686331-3c1adc00-101d-11e9-9a68-b59243fa54fe.jpg)
