@@ -8,7 +8,7 @@
 * [Arduino IDE](https://www.arduino.cc/en/Main/Software) ([configurazione](Arduino-IDE))
 
 ## Altri requisiti 
-* Un [MQTT](MQTT) broker
+* Un broker [MQTT](MQTT)
   * servizi online come per esempio cloudmqtt.com
   * servizi locali come per esempio Mosquitto installato du Raspberry 
 * Un client MQTT per interagire con il modulo 
