@@ -1,0 +1,1 @@
+![tool](https://raw.githubusercontent.com/wiki/roncoa/SmartHome/Immagini/tool_impulso.jpg)
