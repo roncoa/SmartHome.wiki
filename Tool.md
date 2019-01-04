@@ -17,7 +17,9 @@ Nella prima pagina, bisogna inserire alcuni dati fondamentali per il corretto fu
 
 * Altri dati 
   - DEBUG abilita/disabilita il log seriale  
-TELNET_DEBUG abilita/disabilita il log attraverso Telnet  
-WEBSERVER abilita/disabilita il controllo dell'ESP attraverso browser  
-OTA abilita/disabilita l'aggiornamento OTA 
+  - TELNET_DEBUG abilita/disabilita il log attraverso Telnet  
+  - WEBSERVER abilita/disabilita il controllo dell'ESP attraverso browser  
+  - OTA abilita/disabilita l'aggiornamento OTA  
+
+Aaa
 
