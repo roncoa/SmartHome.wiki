@@ -4,7 +4,7 @@
 - [**Requisiti hardware e software**](Requisiti)
 - [**Installazione e configurazione di Arduino IDE**](Arduino-IDE)
 - [**Download e installazione sorgenti e librerie**](Download)
-- [**Configurazione il tool**](Tool)
+- [**Configurazione con il tool**](Tool)
 - [**Caricaremento sul dispositivo**](Upload_firmware)
 
 **Nodi SmartHome**
