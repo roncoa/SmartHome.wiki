@@ -5,6 +5,13 @@
 - [**Installazione e configurazione di Arduino IDE**](Arduino-IDE)
 - [**Download e installazione sorgenti e librerie**](Download)
 - [**Configurazione con il tool**](Tool)
+  - [**Pagina principale**](Tool_main)
+  - [**Tapparella**](Tool_Tapparella)
+  - [**Interruttore**](Tool_Interruttore)
+  - [**Impulso**](Tool_Impulso)
+  - [**Temporizzatore**](Tool_Temporizzatore)
+  - [**Termostato**](Tool_Termostato)
+  - [**Sensore**](Tool_Sensore)
 - [**Caricaremento sul dispositivo**](Upload_firmware)
 
 **Nodi SmartHome**
