@@ -6,7 +6,7 @@ Con Java installato, basta fare doppio click sul file per avviarlo.
 
 Nella prima pagina, bisogna inserire alcuni dati fondamentali per il corretto funzionamento del firmware:
 
-* Numero dei nodi da utilizzare 
+* Numero dei nodi da utilizzare nell'ESP da programmare
 * Dati della rete WiFi
   - ssid
   - password
