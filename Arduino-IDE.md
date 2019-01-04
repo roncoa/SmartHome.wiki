@@ -6,7 +6,7 @@
 - Aprire ``Strumenti`` → ``Scheda:...`` → ``Gestore schede...`` , cercare *esp8266* e installare l'ultima versione di *esp8266 by ESP8266 Community*. Selezionare *Chiudi*.  
 
 
-## *** VERSIONE CONSIGLIATA E CONFIGURAZIONE SCHEDA ***  
+## *** VERSIONE E CONFIGURAZIONE SCHEDA CONSIGLIATI ***  
 
 Core:     ESP8266 Community versione **2.4.0**  
 Scheda:   Generic ESP8266 Module, 80 MHz, 26 MHz, 40MHz, Flash Mode (tabella sotto), Flash Size (tabella sotto), v2 Prebuilt (MSS=536), 115200  
