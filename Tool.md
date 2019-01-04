@@ -25,4 +25,10 @@ Nella prima pagina, bisogna inserire alcuni dati fondamentali per il corretto fu
   - Will_topic 
   - OTAhostname  
 
-Aaa
+* GPIO generali
+  - Status_led
+  - flag inversione Status_led
+  - GPIO pullup/pulldown 
+  - flag inversione 
+
+
