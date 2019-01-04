@@ -1,1 +1,2 @@
-Under construction
+Per la corretta compilazione di SmartHome, bisogna compilare il file _SmartHome_config.h_.
+Per fare ciò, bisogna utilizzare il tool SmartHome_vXX_tool.jar (file java eseguibile presente nella cartella dei sorgenti). 
