@@ -10,16 +10,6 @@ Ogni modulo comunica attraverso il protocollo MQTT con il broker, che puo' esser
 Per interagire con i singoli moduli (contraddistinti da un topic MQTT univoco), bisogna mandare ad esso specifici comandi.   
 Inviando i comandi al modulo (topic), si interagisce con esso, facendogli fare delle operazioni o interrogandolo. Il modulo risponderà sul topic "_TopicModulo_/ack".  
 
-### Protocollo MQTT (Message Queuing Telemetry Transport) 
-e' un protocollo di comunicazione machine-to-machine (M2M) progettato come un protocollo estremamente leggero che implementa un architettura publish/subscribe.
-
-Nella sua essenza un architettura Publish/Subscribe prevede 4 elementi principali:
-* Un agent con il ruolo di Publisher: che invia messaggi al broker indirizzati ad uno specifico Topic
-* Un agent con il ruolo di Subscriber: che riceve messaggi dal broker provenienti da uno specifico Topic
-* Un Broker di comunicazione: un elemento centrale che orchestra tutti i processi di comunicazione e gestisce il ciclo di vita dei topic e dei messaggi
-* Un Topic: un canale di comunicazione dedicato. 
-
-
 Piccolo video di esempio [QUI](https://www.youtube.com/watch?v=1_ZGrr2Y1Ds)  
 A breve sarà disponibile nel Google Play un [applicazione](https://play.google.com/store/apps/details?id=roncoa.SmartHome) Android dalla quale è possibile gestire tutti i vari moduli.  
 Se vuoi diventare un beta tester clicca [QUI](https://play.google.com/apps/testing/roncoa.SmartHome)  
