@@ -1,4 +1,5 @@
 ## Requisiti hardware
+Per iniziare ad usare SmartHome bisogna avere:
 * Un dispositivo con ESP8266. 
 * Un convertitore USB-Seriale di buona qualità che può fornire 3.3V per alimentare il dispositivo.
   * CH340G o FTDI USB-to-Serial
