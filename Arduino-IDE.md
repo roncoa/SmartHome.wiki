@@ -9,7 +9,7 @@
 ## *** VERSIONE CONSIGLIATA E CONFIGURAZIONE SCHEDA ***  
 
 Core:     ESP8266 Community versione 2.4.0  
-Scheda:   Generic ESP8266 Module, 80 MHz, ck, 26 MHz, 40MHz, Flash Mode (tabella sotto), Flash Size (tabella sotto), v2 Prebuilt (MSS=536), Disabled, None, 115200  
+Scheda:   Generic ESP8266 Module, 80 MHz, 26 MHz, 40MHz, Flash Mode (tabella sotto), Flash Size (tabella sotto), v2 Prebuilt (MSS=536), Disabled, None, 115200  
 
 Nodemcu           -> Flash Mode:DIO  Flash Size:4M(1M SPIFFS)  
 Electrodragon     -> Flash Mode:DIO  Flash Size:4M(1M SPIFFS)  
