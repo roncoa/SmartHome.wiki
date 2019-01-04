@@ -1,3 +1,0 @@
-## Modulo "interruttore"
-
-Under construction
