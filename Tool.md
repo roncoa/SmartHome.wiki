@@ -15,6 +15,6 @@ Nella prima pagina, bisogna inserire alcuni dati fondamentali per il corretto fu
   - mqtt_password
   - mqtt_port
 
-DEBUG abilita/disabilita il log seriale
-TELNET DEBUG abilita/disabilita il log attraverso Telnet 
+DEBUG abilita/disabilita il log seriale  
+TELNET_DEBUG abilita/disabilita il log attraverso Telnet 
 
