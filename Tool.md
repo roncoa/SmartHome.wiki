@@ -14,5 +14,4 @@ Nella prima pagina, bisogna inserire alcuni dati fondamentali per il corretto fu
   - mqtt_password
   - mqtt_port
 
-
-[tool](https://user-images.githubusercontent.com/19438993/50686331-3c1adc00-101d-11e9-9a68-b59243fa54fe.jpg)
+![tool](https://user-images.githubusercontent.com/19438993/50686331-3c1adc00-101d-11e9-9a68-b59243fa54fe.jpg)
