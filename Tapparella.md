@@ -4,7 +4,7 @@ Ad esso sono collegati:
 * 2 GPIO usati per comandare 2 relè per il movimento della tapparella (SU/GIU).  
 * 2 GPIO usati come ingressi fisici da pulsanti per comandare direttamente il movimento della tapparella(SU/GIU).  
 
-Nello sketch vanno configurati i seguenti parametri:
+Vanno configurati i seguenti parametri:
 ```
 Tapparella_Topic        -> indica il topic MQTT al quale inviare i comandi per muovere/gestire il modulo  
 RELE_tapparella_SU      -> GPIO usato per comandare il RELE tapparella SU
