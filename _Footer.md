@@ -1,1 +1,1 @@
-[Home](https://github.com/roncoa/SmartHome) | [Wiki](https://github.com/roncoa/SmartHome/wiki) | [![GitHub download](https://img.shields.io/github/downloads/roncoa/smarthome/total.svg)](https://github.com/roncoa/smarthome/releases/latest)
+[Home](https://github.com/roncoa/SmartHome) | [Wiki](https://github.com/roncoa/SmartHome/wiki) | [![GitHub download](https://img.shields.io/github/downloads/roncoa/smarthome/total.svg)](https://github.com/roncoa/smarthome/releases/latest) | [![donate](https://img.shields.io/badge/donate-PayPal-blue.svg)](https://paypal.me/roncoa)
