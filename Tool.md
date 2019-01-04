@@ -5,7 +5,6 @@ Con Java installato, basta fare doppio click sul file per avviarlo.
 ![tool](https://user-images.githubusercontent.com/19438993/50686331-3c1adc00-101d-11e9-9a68-b59243fa54fe.jpg)
 
 Nella prima pagina, bisogna inserire alcuni dati fondamentali per il corretto funzionamento del firmware:
-
 * Numero dei nodi da utilizzare nell'ESP da programmare
 * Dati della rete WiFi
   - ssid
@@ -16,4 +15,6 @@ Nella prima pagina, bisogna inserire alcuni dati fondamentali per il corretto fu
   - mqtt_password
   - mqtt_port
 
+DEBUG abilita/disabilita il log seriale
+TELNET DEBUG abilita/disabilita il log attraverso Telnet 
 
