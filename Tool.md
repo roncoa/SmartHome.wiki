@@ -6,3 +6,5 @@ Nella prima pagina, bisogna inserire alcuni dati fondamentali per il corretto fu
 * Dati della rete WiFi
 * Dati del broker MQTT
 * Numero dei nodi da utilizzare 
+
+<img src="https://github.com/roncoa/SmartHome.wiki/Immagini/IMG_0149.JPG" width="250" align="right" />
