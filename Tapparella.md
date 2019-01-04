@@ -1,6 +1,6 @@
 ## Modulo "tapparella"  
 
-Documentazione under condtruction  
+Documentazione provvisoria under construction  
 
 
 Il modulo "tapparella" serve per comandare tapparelle o serrande.  
