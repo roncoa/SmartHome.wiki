@@ -21,5 +21,7 @@ Nella prima pagina, bisogna inserire alcuni dati fondamentali per il corretto fu
   - WEBSERVER abilita/disabilita il controllo dell'ESP attraverso browser  
   - OTA abilita/disabilita l'aggiornamento OTA  
 
+* Topic generali  
+  - Will_topic 
+  - OTAhostname
 Aaa
-
