@@ -29,6 +29,7 @@ Nella prima pagina, bisogna inserire alcuni dati fondamentali per il corretto fu
   - Status_led
   - flag inversione Status_led
   - GPIO pullup/pulldown 
-  - flag inversione 
+  - flag inversione relè 
+
 
 
