@@ -27,4 +27,8 @@ Carica il file del firmware scaricato * image.bin * con il seguente comando:
 esptool.py --port COMx write_flash -fs 1MB -fm dout 0x0 image.bin
 ```
 NOTA 1: al termine del comando, il dispositivo è fuori dalla modalità di caricamento del firmware!  
-NOTA 2: per l'inizializzazione corretta del dispositivo dopo il primo caricamento del firmware, spegnere e accendere il dispositivo.
+NOTA 2: per l'inizializzazione corretta del dispositivo dopo il primo caricamento del firmware, spegnere e accendere il dispositivo.  
+```
+esptool.py --port com6 flash_id
+esptool.py --port com6 chip_id
+```
