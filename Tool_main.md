@@ -28,6 +28,6 @@ Nella prima pagina, bisogna inserire alcuni dati fondamentali per il corretto fu
   - flag inversione relè - inverte la logica di funzionamento delle uscite (relè) 
   
 
-* - nel Willtopic viene pubblicato il payload:  
+(*) - nel Willtopic viene pubblicato il payload:  
 "online" all'avvio del dispositivo e al refresh connessioni  
 "offline" dopo 5 secondi che il dispositivo è offline 
