@@ -18,11 +18,11 @@ Nella prima pagina, bisogna inserire alcuni dati fondamentali per il corretto fu
   - OTA - abilita/disabilita l'aggiornamento OTA  
 
 * Topic generali  
-  - Will_topic - lasciare vuoto
-  - OTAhostname - lasciare vuoto  
+  - Will_topic - lasciare vuoto per configurazione automatica 
+  - OTAhostname - lasciare vuoto per configurazione automatica 
 
 * GPIO generali
-  - Status_led
-  - flag inversione Status_led
-  - GPIO pullup/pulldown 
-  - flag inversione relè 
+  - Status_led - GPIO al quale connettere il led di stato 
+  - flag inversione Status_led - inverte la logica di lampeggio del led di stato 
+  - GPIO pullup/pulldown - connessione della resistenza degli ingressi 
+  - flag inversione relè - inverte la logica di funzionamento delle uscite (relè) 
