@@ -19,7 +19,7 @@ Nella prima pagina, bisogna inserire alcuni dati fondamentali per il corretto fu
 
 * Topic generali  
   - Will_topic - lasciare vuoto per configurazione automatica (*) 
-  - OTAhostname - lasciare vuoto per configurazione automatica **
+  - OTAhostname - lasciare vuoto per configurazione automatica (**) 
 
 * GPIO generali
   - Status_led - GPIO al quale connettere il led di stato 
@@ -29,4 +29,6 @@ Nella prima pagina, bisogna inserire alcuni dati fondamentali per il corretto fu
   
 Note:  
 (*) Il Willtopic viene usato principalmente da Home assistant nel campo 'availability_topic' per visualizzare il dispositivo 'disponibile' o 'non disponibile'.  
-Lasciandolo vuoto, il firmware lo configura in automatico con il MacAddress (12 caratteri in minuscolo senza ':'), quindi in questo caso,in Home assistant, mettere 'availability_topic: "1234567890ab"' dove '1234567890ab' è il MacAddress dell'ESP.
+Lasciandolo vuoto, il firmware lo configura in automatico con il MacAddress (12 caratteri in minuscolo senza ':'), quindi in questo caso,in Home assistant, mettere 'availability_topic: "1234567890ab"' dove '1234567890ab' è il MacAddress dell'ESP. 
+(**) - L' OTAhostname è il nome visualizzato in Arduino IDE per il caricamento OTA del firmware. 
+Lasciandolo vuoto, il firmware lo configura in automatico con il MacAddress. 
