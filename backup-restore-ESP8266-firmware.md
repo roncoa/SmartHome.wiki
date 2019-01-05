@@ -1,5 +1,5 @@
 ## Download di Esptool
-Se non si dispone di una copia installata di Python 2.x o 3.x, scaricarla e installarla https://www.python.org/.
+Se non si dispone di una copia installata di Python 2.x o 3.x, scaricarla e installarla https://www.python.org/  
 Scarica il codice sorgente di Esptool da https://github.com/espressif/esptool/releases in una cartella conosciuta.
 ## Installazione di Esptool
 Andare alla cartella conosciuta e installa Esptool con il comando ``python setup.py install``.
