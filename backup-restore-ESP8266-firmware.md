@@ -38,10 +38,11 @@ NOTE1: When the command completes the device is out of firmware upload mode!
 
 NOTE2: For a proper device initialization after first firmware upload power down and power up the device.
 
+
+
 ### ESPTOOL Executable (Windows & Linux)
 
 La versione eseguibile di esptool è gestita da Ivan Grokhotkov e le versioni sono conservate in 
- 
 [https://github.com/igrr/esptool-ck/releases](https://github.com/igrr/esptool-ck/releases)
 
 ### Download and Install
