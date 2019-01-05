@@ -28,8 +28,7 @@ Nella prima pagina, bisogna inserire alcuni dati fondamentali per il corretto fu
   - flag inversione relè - inverte la logica di funzionamento delle uscite (relè) 
   
 Note:  
-(*) Il Willtopic viene usato principalmente da Home assistant nel campo 'availability_topic'. 
-
+(*) Il Willtopic viene usato principalmente da Home assistant nel campo 'availability_topic' per visualizzare il dispositivo disponibile o non disponibile. 
 Lasciandolo vuoto, il firmware lo configura in automatico con il MacAddress (12 caratteri in minuscolo senza ':')  
 Nel Willtopic viene pubblicato il payload:  
 "online" all'avvio del dispositivo e al refresh connessioni  
