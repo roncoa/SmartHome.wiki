@@ -31,4 +31,6 @@ NOTA 2: per l'inizializzazione corretta del dispositivo dopo il primo caricament
 ```
 esptool.py --port com6 flash_id
 esptool.py --port com6 chip_id
-```
+```  
+la modalità flash è QIO per la maggior parte ESP8266 ESP-01/07 (512 kByte moduli) e DIO per la maggior parte ESP32 e ESP8266 ESP-12 (> = 4 moduli MByte). ESP8285 richiede DOUT.
+
