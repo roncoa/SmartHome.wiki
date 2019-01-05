@@ -31,4 +31,5 @@ Nella prima pagina, bisogna inserire alcuni dati fondamentali per il corretto fu
 (*) - Lasciandolo vuoto, il firmware lo configura in automatico con il MacAddress (12 caratteri in minuscolo senza ':')  
 Nel Willtopic viene pubblicato il payload:  
 "online" all'avvio del dispositivo e al refresh connessioni  
-"offline" dopo 5 secondi che il dispositivo è offline 
+"offline" dopo 5 secondi che il dispositivo è offline  
+Il Willtopic viene usato principalmente da Home assistant nel campo 'availability_topic' 
