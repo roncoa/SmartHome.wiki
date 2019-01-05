@@ -3,13 +3,13 @@
 Nella prima pagina, bisogna inserire alcuni dati fondamentali per il corretto funzionamento del firmware:
 * Numero dei nodi da utilizzare nell'ESP da programmare
 * Dati della rete WiFi
-  - ssid
-  - password
+  - ssid - ssid rete WiFi 
+  - password - password rete WiFi 
 * Dati del broker MQTT
-  - mqtt_server
-  - mqtt_user
-  - mqtt_password
-  - mqtt_port
+  - mqtt_server - url bokeh 
+  - mqtt_user - user broker 
+  - mqtt_password - password broker 
+  - mqtt_port - porta broker 
 
 * Altri dati 
   - DEBUG - abilita/disabilita il log seriale  
