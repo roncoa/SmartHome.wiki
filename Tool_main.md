@@ -18,11 +18,16 @@ Nella prima pagina, bisogna inserire alcuni dati fondamentali per il corretto fu
   - OTA - abilita/disabilita l'aggiornamento OTA  
 
 * Topic generali  
-  - Will_topic - lasciare vuoto per configurazione automatica 
-  - OTAhostname - lasciare vuoto per configurazione automatica 
+  - Will_topic - lasciare vuoto per configurazione automatica *
+  - OTAhostname - lasciare vuoto per configurazione automatica **
 
 * GPIO generali
   - Status_led - GPIO al quale connettere il led di stato 
   - flag inversione Status_led - inverte la logica di lampeggio del led di stato 
   - GPIO pullup/pulldown - connessione della resistenza degli ingressi (vcc o gnd) 
   - flag inversione relè - inverte la logica di funzionamento delle uscite (relè) 
+  
+
+* - nel Willtopic viene pubblicato il payload:  
+"online" all'avvio del dispositivo e al refresh connessioni  
+"offline" dopo 5 secondi che il dispositivo è offline 
