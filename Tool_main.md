@@ -24,5 +24,5 @@ Nella prima pagina, bisogna inserire alcuni dati fondamentali per il corretto fu
 * GPIO generali
   - Status_led - GPIO al quale connettere il led di stato 
   - flag inversione Status_led - inverte la logica di lampeggio del led di stato 
-  - GPIO pullup/pulldown - connessione della resistenza degli ingressi 
+  - GPIO pullup/pulldown - connessione della resistenza degli ingressi (vcc o gnd) 
   - flag inversione relè - inverte la logica di funzionamento delle uscite (relè) 
