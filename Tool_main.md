@@ -18,7 +18,7 @@ Nella prima pagina, bisogna inserire alcuni dati fondamentali per il corretto fu
   - OTA - abilita/disabilita l'aggiornamento OTA  
 
 * Topic generali  
-  - Will_topic - lasciare vuoto per configurazione automatica *
+  - Will_topic - lasciare vuoto per configurazione automatica (*) 
   - OTAhostname - lasciare vuoto per configurazione automatica **
 
 * GPIO generali
@@ -31,3 +31,4 @@ Nella prima pagina, bisogna inserire alcuni dati fondamentali per il corretto fu
 (*) - nel Willtopic viene pubblicato il payload:  
 "online" all'avvio del dispositivo e al refresh connessioni  
 "offline" dopo 5 secondi che il dispositivo è offline 
+Lasciandolo vuoto, il firmware lo configura in automatico con il MacAddresd (12 caratteri in minuscolo senza ':') 
