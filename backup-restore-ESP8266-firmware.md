@@ -29,37 +29,11 @@ NOTA 2: bastano pochi secondi per cancellare 1 M di flash.
 ### Upload firmware
 Assicurarsi che il dispositivo sia in modalità di caricamento del firmware.  
 
-Carica il file del firmware Tasmota scaricato * sonoff.bin * con il seguente comando:
+Carica il file del firmware scaricato * image.bin * con il seguente comando:
 
 ```
-esptool.py --port COM5 write_flash -fs 1MB -fm dout 0x0 sonoff.bin
+esptool.py --port COM5 write_flash -fs 1MB -fm dout 0x0 image.bin
 ```
-NOTE1: When the command completes the device is out of firmware upload mode!
+NOTA 1: al termine del comando, il dispositivo è fuori dalla modalità di caricamento del firmware!  
 
-NOTE2: For a proper device initialization after first firmware upload power down and power up the device.
-
-
-
-### ESPTOOL Executable (Windows & Linux)
-
-La versione eseguibile di esptool è gestita da Ivan Grokhotkov e le versioni sono conservate in 
-[https://github.com/igrr/esptool-ck/releases](https://github.com/igrr/esptool-ck/releases)
-
-### Download and Install
-
-Ai fini della semplicità, qui verrà spiegata solo la versione di Windows, ma il comando e i parametri sono gli stessi per Windows, Linux e MAC / OSX.
-
-Scarica l'ultima versione da [https://github.com/igrr/esptool-ck/releases](https://github.com/igrr/esptool-ck/releases) ed estrae il file compresso in una posizione nota.
-
-### Download Sonoff-Tasmota
-
-Una volta che il dispositivo si trova in modalità di caricamento del firmware, si raccomandano i seguenti comandi per il completamento del flash del firmware.
-
-Cancella completamente il flash con il seguente comando (sostituendo la porta COM per quella che era stata usata sul tuo computer)
-`esptool -cp COM3 -cb 115200 -ce -v`
-
-Una volta completata la cancellazione, ripristinare il dispositivo in modalità di programmazione e quindi caricare il firmware utilizzando il seguente comando
-
-`esptool -cp COM3 -cb 115200 -bm dout -cf sonoff.bin -v`
-
-
+NOTA 2: per l'inizializzazione corretta del dispositivo dopo il primo caricamento del firmware, spegnere e accendere il dispositivo.
