@@ -29,8 +29,4 @@ Nella prima pagina, bisogna inserire alcuni dati fondamentali per il corretto fu
   
 Note:  
 (*) Il Willtopic viene usato principalmente da Home assistant nel campo 'availability_topic' per visualizzare il dispositivo 'disponibile' o 'non disponibile'.  
-Lasciandolo vuoto, il firmware lo configura in automatico con il MacAddress (12 caratteri in minuscolo senza ':'), quindi in questo caso mettere 'availability_topic: "1234567890ab"' dove '1234567890ab' è il MacAddress dell'ESP.  
-Nel Willtopic viene pubblicato il payload:
-- "online" all'avvio del dispositivo e al refresh connessioni  
-- "offline" dopo 5 secondi che il dispositivo è offline  
- 
+Lasciandolo vuoto, il firmware lo configura in automatico con il MacAddress (12 caratteri in minuscolo senza ':'), quindi in questo caso,in Home assistant, mettere 'availability_topic: "1234567890ab"' dove '1234567890ab' è il MacAddress dell'ESP.
