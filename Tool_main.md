@@ -27,8 +27,8 @@ Nella prima pagina, bisogna inserire alcuni dati fondamentali per il corretto fu
   - GPIO pullup/pulldown - connessione della resistenza degli ingressi (vcc o gnd) 
   - flag inversione relè - inverte la logica di funzionamento delle uscite (relè) 
   
-
-(*) - Lasciandolo vuoto, il firmware lo configura in automatico con il MacAddress (12 caratteri in minuscolo senza ':')  
+Note:  
+(*) Willtopic - Lasciandolo vuoto, il firmware lo configura in automatico con il MacAddress (12 caratteri in minuscolo senza ':')  
 Nel Willtopic viene pubblicato il payload:  
 "online" all'avvio del dispositivo e al refresh connessioni  
 "offline" dopo 5 secondi che il dispositivo è offline  
