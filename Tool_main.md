@@ -1,4 +1,4 @@
-![tool](https://raw.githubusercontent.com/wiki/roncoa/SmartHome/Immagini/tool.jpg)
+![tool](https://raw.githubusercontent.com/wiki/roncoa/SmartHome/Immagini/tool_main.jpg)
 
 Nella prima pagina, bisogna inserire alcuni dati fondamentali per il corretto funzionamento del firmware:
 * Numero dei nodi da utilizzare nell'ESP da programmare
