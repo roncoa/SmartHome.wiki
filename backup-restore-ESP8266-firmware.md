@@ -11,23 +11,25 @@ Eseguire il backup del firmware corrente con il seguente comando:
 ```
 esptool.py --port COMx read_flash 0x00000 0x400000 image.bin
 ```
-### Erase firmware
+## Erase firmware
 Cancellare la memoria flash completa contenente il firmware con il seguente comando:
 ```
 esptool.py --port COMx erase_flash
  ```
-### Upload firmware
-Carica il file del firmware scaricato * image.bin * con il seguente comando:
+## Upload firmware
+Caricare il file del firmware *image.bin* con il seguente comando:
 ```
 esptool.py --port COMx write_flash -fs 4MB -fm dout 0x0 image.bin
 ```
 NOTA: per l'inizializzazione corretta del dispositivo dopo il primo caricamento del firmware, spegnere e accendere il dispositivo.  
+
+## IMPORTANTE settare correttamente i valori di flash size e flash mode in base al vostro dispositivo.  
+Verificare il **flash size** con il comando:
 ```
-esptool.py --port com6 flash_id
-esptool.py --port com6 chip_id
+esptool.py --port COMx flash_id
 ```  
-La modalità flash è:  
-DIO  per la maggior parte degli ESP32 e ESP8266 ESP-12 (>=4 moduli MByte)  
-QIO  per la maggior parte ESP8266 ESP-01/07 (512 kByte moduli)  
-DOUT per gli ESP8285
+Il **flash mode** è:  
+**DIO**  per la maggior parte degli ESP32 e ESP8266 ESP-12 (moduli con >= 4 MByte)  
+**QIO**  per la maggior parte ESP8266 ESP-01/07 (moduli con 512 kByte)  
+**DOUT** per gli ESP8285
 
