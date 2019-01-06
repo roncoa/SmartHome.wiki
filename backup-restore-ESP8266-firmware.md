@@ -31,5 +31,5 @@ Il **flash mode** è:
 **QIO**  per la maggior parte ESP8266 ESP-01/07 (moduli con 512 kByte)  
 **DOUT** per gli ESP8285  
 
-# NOTA: per l'inizializzazione corretta del dispositivo dopo il primo caricamento del firmware, spegnere e accendere il dispositivo. 
+# NOTA: per l'inizializzazione corretta, dopo il caricamento del firmware, spegnere e accendere il dispositivo. 
 
