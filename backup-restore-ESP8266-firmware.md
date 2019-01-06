@@ -21,8 +21,6 @@ Caricare il file del firmware *image.bin* con il seguente comando:
 ```
 esptool.py --port COMx write_flash -fs 4MB -fm dout 0x0 image.bin
 ```
-NOTA: per l'inizializzazione corretta del dispositivo dopo il primo caricamento del firmware, spegnere e accendere il dispositivo.  
-
 ## IMPORTANTE settare correttamente i valori di flash size e flash mode in base al vostro dispositivo.  
 Verificare il **flash size** con il comando:
 ```
@@ -31,5 +29,7 @@ esptool.py --port COMx flash_id
 Il **flash mode** è:  
 **DIO**  per la maggior parte degli ESP32 e ESP8266 ESP-12 (moduli con >= 4 MByte)  
 **QIO**  per la maggior parte ESP8266 ESP-01/07 (moduli con 512 kByte)  
-**DOUT** per gli ESP8285
+**DOUT** per gli ESP8285  
+
+# NOTA: per l'inizializzazione corretta del dispositivo dopo il primo caricamento del firmware, spegnere e accendere il dispositivo. 
 
