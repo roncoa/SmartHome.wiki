@@ -1,10 +1,10 @@
 ## Download di Esptool
 Se non si dispone di una copia installata di Python 2.x o 3.x, scaricarla e installarla https://www.python.org/  
-Scarica il codice sorgente di Esptool da https://github.com/espressif/esptool/releases in una cartella conosciuta.
+Scaricare il codice sorgente di Esptool da https://github.com/espressif/esptool/releases in una cartella conosciuta.
 ## Installazione di Esptool
-Andare alla cartella conosciuta e installa Esptool con il comando  
+Andare alla cartella conosciuta e installare Esptool con il comando  
 ```
-python setup.py install
+setup.py install
 ```
 ## Backup firmware
 Assicurarsi che il dispositivo sia in modalità di caricamento del firmware.  
@@ -24,7 +24,7 @@ NOTA 1: al termine del comando, il dispositivo è fuori dalla modalità di caric
 Assicurarsi che il dispositivo sia in modalità di caricamento del firmware.  
 Carica il file del firmware scaricato * image.bin * con il seguente comando:
 ```
-esptool.py --port COMx write_flash -fs 1MB -fm dout 0x0 image.bin
+esptool.py --port COMx write_flash -fs 4MB -fm dout 0x0 image.bin
 ```
 NOTA 1: al termine del comando, il dispositivo è fuori dalla modalità di caricamento del firmware!  
 NOTA 2: per l'inizializzazione corretta del dispositivo dopo il primo caricamento del firmware, spegnere e accendere il dispositivo.  
