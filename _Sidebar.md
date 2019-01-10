@@ -25,7 +25,7 @@
 
 **Integrazione Home assistant**
 - [**Auto discovery**](HA_discovery) 
-- [**Configurazione manuale**](Tool) 
+- [**Configurazione manuale**](HA_yaml) 
   - [**Tapparella**](HA_Tapparella)
   - [**Interruttore**](HA_Interruttore)
   - [**Termostato**](HA_Termostato)
