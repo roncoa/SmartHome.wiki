@@ -24,7 +24,8 @@
 - [**Sensore**](Sensore)  
 
 **Integrazione Home assistant**
-- [**Auto discovery**](HA_discovery)
-- [**Tapparella**](HA_Tapparella)
-- [**Interruttore**](HA_Interruttore)
-- [**Termostato**](HA_Termostato)
+- [**Auto discovery**](HA_discovery) 
+- [**Configurazione manuale**](Tool) 
+  - [**Tapparella**](HA_Tapparella)
+  - [**Interruttore**](HA_Interruttore)
+  - [**Termostato**](HA_Termostato)
