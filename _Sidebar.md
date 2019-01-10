@@ -24,7 +24,7 @@
 - [**Sensore**](Sensore)  
 
 **Integrazione Home assistant**
-- [**Auto discovery**](HA_discovery) 
+- [**MQTT auto discovery**](HA_discovery) 
 - [**Configurazione manuale**](HA_yaml) 
   - [**Tapparella**](HA_Tapparella)
   - [**Interruttore**](HA_Interruttore)
