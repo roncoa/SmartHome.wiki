@@ -7,6 +7,7 @@
 - [**Download e installazione sorgenti e librerie**](Download)
 - [**Configurazione con il tool**](Tool)
   - [**Pagina principale**](Tool_main)
+    - [**Extra**](Tool_main_extra)
   - [**Tapparella**](Tool_Tapparella)
   - [**Interruttore**](Tool_Interruttore)
   - [**Impulso**](Tool_Impulso)
