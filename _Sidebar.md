@@ -3,6 +3,7 @@
 **Iniziare con SmartHome**
 - [**Requisiti hardware e software**](Requisiti)
 - [**Installazione e configurazione di Arduino IDE**](Arduino-IDE)
+- [**Backup/restore firmware**](backup-restore-ESP8266-firmware)
 - [**Download e installazione sorgenti e librerie**](Download)
 - [**Configurazione con il tool**](Tool)
   - [**Pagina principale**](Tool_main)
@@ -20,4 +21,13 @@
 - [**Impulso**](Impulso)
 - [**Temporizzatore**](Temporizzatore)
 - [**Termostato**](Termostato)
-- [**Sensore**](Sensore)
+- [**Sensore**](Sensore)  
+
+**Integrazione Home assistant**
+- [**MQTT auto discovery**](HA_discovery) 
+- [**Configurazione manuale**](HA_yaml) 
+  - [**Tapparella**](HA_Tapparella)
+  - [**Interruttore**](HA_Interruttore)
+  - [**Impulso**](HA_Impulso)
+  - [**Temporizzatore**](HA_Temporizzatore)
+  - [**Termostato**](HA_Termostato)
