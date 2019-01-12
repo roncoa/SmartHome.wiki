@@ -9,5 +9,3 @@ Con Java installato, basta fare doppio click sul file per avviarlo.
 - [**Temporizzatore**](Tool_Temporizzatore)
 - [**Termostato**](Tool_Termostato)
 - [**Sensore**](Tool_Sensore)
-
-
