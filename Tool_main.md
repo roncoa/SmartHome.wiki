@@ -6,20 +6,22 @@ Nella prima pagina, bisogna inserire alcuni dati fondamentali per il corretto fu
   - ssid - ssid rete WiFi 
   - password - password rete WiFi 
 * Dati del broker MQTT
-  - mqtt_server - url bokeh 
-  - mqtt_user - user broker 
-  - mqtt_password - password broker 
-  - mqtt_port - porta broker 
+  - server - url broker 
+  - user - user broker 
+  - password - password broker 
+  - port - porta broker 
 
 * Altri dati 
   - DEBUG - abilita/disabilita il log seriale  
-  - TELNET_DEBUG - abilita/disabilita il log attraverso Telnet  
+  - TELNET DEBUG - abilita/disabilita il log attraverso Telnet  
   - WEBSERVER - abilita/disabilita il controllo dell'ESP attraverso browser  
   - OTA - abilita/disabilita l'aggiornamento OTA  
+  - Home Assistant discovery - i nodi vengono automaticamente aggiunti in Home Assistant  
+  - NFC Impulso1 - abilita l'NFC reader per il nodo Impulso1  
 
 * Topic generali  
-  - Will_topic - lasciare vuoto per configurazione automatica (*) 
-  - OTAhostname - lasciare vuoto per configurazione automatica (**) 
+  - Will topic - lasciare vuoto per configurazione automatica (*) 
+  - OTA hostname - lasciare vuoto per configurazione automatica (**) 
 
 * GPIO generali
   - Status_led - GPIO al quale connettere il led di stato 
