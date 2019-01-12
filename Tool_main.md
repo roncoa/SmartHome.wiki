@@ -16,7 +16,7 @@ Nella prima pagina, bisogna inserire alcuni dati fondamentali per il corretto fu
   - TELNET DEBUG - abilita/disabilita il log attraverso Telnet  
   - WEBSERVER - abilita/disabilita il controllo dell'ESP attraverso browser  
   - OTA - abilita/disabilita l'aggiornamento OTA  
-  - Home Assistant discovery - i nodi vengono automaticamente aggiunti in Home Assistant  
+  - Home Assistant discovery - i nodi vengono automaticamente aggiunti in [Home Assistant](HA_discovery) 
   - NFC Impulso1 - abilita l'NFC reader per il nodo Impulso1  
 
 * Topic generali  
