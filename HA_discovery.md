@@ -5,3 +5,5 @@ mqtt:
   discovery: true
   discovery_prefix: homeassistant 
 ```
+
+Nel tool abilitare *Home assistant discovery* 
