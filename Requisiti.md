@@ -1,7 +1,7 @@
 ## Requisiti hardware
 * Un dispositivo con ESP8266. 
 * Un convertitore USB-Seriale di buona qualità che può fornire 3.3V per alimentare il dispositivo.
-  * CH340G o FTDI USB-to-Serial
+  * [CH340](https://sparks.gogo.co.nz/ch340.html) o [CP210x](https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers) USB to UART Bridge
   * O dispositivi come NodeMCU o Wemos D1, che hanno a bordo un connettore USB 
 
 ## Requisiti software
