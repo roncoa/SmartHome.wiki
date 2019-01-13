@@ -80,6 +80,6 @@ automation:
           retain: false
       - delay: 00:00:02  
 ```
-nel campo "command_topic" mettere il topic che avete impostato nel firmware  
-nel campo "state_topic" mettere lo stesso valore del campo "command_topic" + "/ack"  
-nel campo "availability_topic" al posto di "123456789012" mettere il MacAddress dell'ESP (12 caratteri in minuscolo senza ':') oppure il valore che avete impostato nel campo "WillTopic" nel firmware
+nel campo "command_topic" mettere il topic che avete impostato nel firmware,  
+nel campo "state_topic" mettere lo stesso valore del campo "command_topic" + "/ack",  
+nel campo "availability_topic" al posto di "123456789012" mettere il MacAddress dell'ESP (12 caratteri in minuscolo senza ':') oppure il valore che avete impostato nel campo "WillTopic" nel firmware. 
