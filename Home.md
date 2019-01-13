@@ -12,5 +12,4 @@ Piccolo video di esempio [QUI](https://www.youtube.com/watch?v=1_ZGrr2Y1Ds)
 A breve sarà disponibile nel Google Play un [applicazione](https://play.google.com/store/apps/details?id=roncoa.SmartHome) Android dalla quale è possibile gestire tutti i vari moduli.  
 Se vuoi diventare un beta tester clicca [QUI](https://play.google.com/apps/testing/roncoa.SmartHome) 
 
-IMPORTANTE: dalla versione v5.0 l'app presente nel play store non è più compatibile.  
-Utilizzare il file .apk presente nrl firmware. 
+IMPORTANTE: dalla versione v5.0 l'app presente nel play store non è più compatibile.  Per utilizzare quella nuova, installare sul telefono il file .apk presente nel firmware. 
