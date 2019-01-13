@@ -7,3 +7,5 @@ mqtt:
 ```
 
 Nel tool abilitare *Home assistant discovery* 
+  
+Il discovery funziona per i nodi Tapparella, Interruttore, Impulso e Temporizzatore. 
