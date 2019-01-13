@@ -19,7 +19,7 @@ esptool.py --port COMx erase_flash
 ## Upload firmware
 Caricare il file del firmware *image.bin* con il seguente comando:
 ```
-esptool.py --port COMx write_flash -fs 4MB -fm dout 0x0 image.bin
+esptool.py --port COMx write_flash -fs 4MB -fm dio 0x0 image.bin
 ```
 ## IMPORTANTE settare correttamente i valori di flash size e flash mode in base al vostro dispositivo.  
 Verificare il **flash size** con il comando:
