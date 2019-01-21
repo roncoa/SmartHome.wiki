@@ -23,7 +23,6 @@ giu           -> comando GIU
 stop          -> comando STOP  
 t=XX o T=XX   -> XX indica il tempo massimo di movimento della tapparella (es. T=30 -> setta il tempo massimo a 30 sec.)  
 stato         -> restituisce sul topic ACK lo stato dei relè e per quanto tempo la tapparella può restare in azione (in sec.)  
-stato2        -> restituisce sul topic ACK2 lo stato dei relè  
 reset         -> pulisce la memoria EEPROM e resetta l'ESP
 +XX           -> alza la tapparella della percentuale XX (es. +50 -> alza la tapparella del 50% del tempo massimo impostato)
 -XX           -> abbassa la tapparella della percentuale XX (es. +30 -> abbassa la tapparella del 30% del tempo massimo impostato)
