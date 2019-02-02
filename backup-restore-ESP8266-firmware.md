@@ -10,7 +10,10 @@ setup.py install
 Eseguire il backup del firmware corrente con il seguente comando:
 ```
 esptool.py --port COMx read_flash 0x00000 0x400000 image.bin
-```
+```  
+0x400000 per 4M  
+0x200000 per 2M  
+0x100000 per 1M  
 ## Erase firmware
 Cancellare la memoria flash completa contenente il firmware con il seguente comando:
 ```
@@ -21,6 +24,9 @@ Caricare il file del firmware *image.bin* con il seguente comando:
 ```
 esptool.py --port COMx write_flash -fs 4MB -fm dio 0x0 image.bin
 ```
+4MB per 4M  
+2MB per 2M  
+1MB per 1M    
 ## IMPORTANTE settare correttamente i valori di flash size e flash mode in base al vostro dispositivo.  
 Verificare il **flash size** con il comando:
 ```
