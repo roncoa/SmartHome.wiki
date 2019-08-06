@@ -12,5 +12,5 @@ Piccolo video di esempio [QUI](https://www.youtube.com/watch?v=1_ZGrr2Y1Ds)
 A breve sarà disponibile nel Google Play un [applicazione](https://play.google.com/store/apps/details?id=roncoa.SmartHome) Android dalla quale è possibile gestire tutti i vari moduli.  
 Se vuoi diventare un beta tester clicca [QUI](https://play.google.com/apps/testing/roncoa.SmartHome) 
 
-**APP ANDROID**: dalla versione Smarthome v5.0 nel play store è presente una nuova versione dell'[APP](https://play.google.com/store/apps/details?id=roncoa.SmartHome)
-Fino alla versione 4.5 di SmartHome installare [QUESTA](https://github.com/roncoa/SmartHome/blob/master/SmartHome_ESP8266/SmartHome_v45/16.apk) versione
+**APP ANDROID**: da Smarthome v5.0 nel play store è presente una nuova versione dell'[APP](https://play.google.com/store/apps/details?id=roncoa.SmartHome)  
+Per versioni precedenti a SmartHome v5.0 , installare [QUESTA](https://github.com/roncoa/SmartHome/blob/master/SmartHome_ESP8266/SmartHome_v45/16.apk) versione
