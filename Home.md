@@ -9,8 +9,7 @@ Ogni modulo comunica attraverso il protocollo [MQTT](MQTT) con il broker, che pu
 Per interagire con i singoli moduli (contraddistinti da un topic MQTT univoco), bisogna inviargli specifici comandi facendogli compiere operazioni specifiche del modulo o interrogandolo. Il modulo risponderà sul topic "_TopicModulo_/ack".  
 
 Piccolo video di esempio [QUI](https://www.youtube.com/watch?v=1_ZGrr2Y1Ds)  
-A breve sarà disponibile nel Google Play un [applicazione](https://play.google.com/store/apps/details?id=roncoa.SmartHome) Android dalla quale è possibile gestire tutti i vari moduli.  
-Se vuoi diventare un beta tester clicca [QUI](https://play.google.com/apps/testing/roncoa.SmartHome) 
 
 **APP ANDROID**: da Smarthome v5.0 nel play store è presente una [nuova versione dell'APP](https://play.google.com/store/apps/details?id=roncoa.SmartHome)  
+Se vuoi diventare un beta tester clicca [QUI](https://play.google.com/apps/testing/roncoa.SmartHome)  
 Per versioni precedenti a SmartHome v5.0 , installare [QUESTA versione](https://github.com/roncoa/SmartHome/blob/master/SmartHome_ESP8266/SmartHome_v45/16.apk) 
