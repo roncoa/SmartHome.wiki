@@ -13,3 +13,4 @@ A breve sarà disponibile nel Google Play un [applicazione](https://play.google.
 Se vuoi diventare un beta tester clicca [QUI](https://play.google.com/apps/testing/roncoa.SmartHome) 
 
 **APP ANDROID**: dalla versione Smarthome v5.0 nel play store è presente una nuova versione dell'[APP](https://play.google.com/store/apps/details?id=roncoa.SmartHome)
+Fino alla versione 4.5 di SmartHome installare [QUESTA](https://github.com/roncoa/SmartHome/blob/master/SmartHome_ESP8266/SmartHome_v45/16.apk) versione
