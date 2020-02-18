@@ -2,9 +2,12 @@
 
 **SmartHome V6.0**
 - [**V6.0**](v60_main)
+- [**Requisiti hardware e software**](v60_requisiti)
+- [**Backup/restore firmware**](backup-restore-ESP8266-firmware)
+- [**Installazione**](v60_installazione)
 
 
-**Iniziare con SmartHome**
+**Iniziare con SmartHome V5.0**
 - [**Requisiti hardware e software**](Requisiti)
 - [**Installazione e configurazione di Arduino IDE**](Arduino-IDE)
 - [**Backup/restore firmware**](backup-restore-ESP8266-firmware)
