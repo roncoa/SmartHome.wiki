@@ -10,6 +10,6 @@ Per interagire con i singoli moduli (contraddistinti da un topic MQTT univoco), 
 
 Piccolo video di esempio [QUI](https://www.youtube.com/watch?v=1_ZGrr2Y1Ds)  
 
-**APP ANDROID**: da Smarthome v5.0 nel play store è presente una [nuova versione dell'APP](https://play.google.com/store/apps/details?id=roncoa.SmartHome)  
+**APP ANDROID**: dalla versione V5.0 in poi, nel play store è presente una [nuova versione dell'APP](https://play.google.com/store/apps/details?id=roncoa.SmartHome)  
 Se vuoi diventare un beta tester clicca [QUI](https://play.google.com/apps/testing/roncoa.SmartHome)  
 Per versioni precedenti a SmartHome v5.0 , installare [QUESTA versione](https://github.com/roncoa/SmartHome/blob/master/varie/old_app_android.zip) 
