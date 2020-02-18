@@ -7,7 +7,7 @@
 - [**Installazione**](v60_installazione)
 
 
-**Iniziare con SmartHome V5.0**
+**SmartHome V5.0**
 - [**Requisiti hardware e software**](Requisiti)
 - [**Installazione e configurazione di Arduino IDE**](Arduino-IDE)
 - [**Backup/restore firmware**](backup-restore-ESP8266-firmware)
