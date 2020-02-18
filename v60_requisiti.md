@@ -5,7 +5,7 @@
   * O dispositivi come NodeMCU o Wemos D1, che hanno a bordo un connettore USB 
 
 ## Requisiti software
-* [esptool](https://github.com/roncoa/SmartHome/wiki/backup-restore-ESP8266-firmware#download-di-esptool) ([configurazione](https://github.com/roncoa/SmartHome/wiki/backup-restore-ESP8266-firmware#installazione-di-esptool))
+* [esptool](https://github.com/roncoa/SmartHome/wiki/backup-restore-ESP8266-firmware#download-di-esptool) ([installazione](https://github.com/roncoa/SmartHome/wiki/backup-restore-ESP8266-firmware#installazione-di-esptool))
 
 ## Altri requisiti 
 * Un broker [MQTT](MQTT)
