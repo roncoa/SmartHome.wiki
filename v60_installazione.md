@@ -1,5 +1,5 @@
 ## Download files binari di SmartHome 
-- Scaricare l'ultima release di _SmartHome V6.0_ (SmartHome_v60xxxxx.zip) ad esempio https://github.com/roncoa/SmartHome/releases/download/v60beta6/SmartHome_v60beta6.zip 
+- Scaricare l'ultima release di _SmartHome V6.0_ (SmartHome_v60xxxxx.zip) ad esempio https://github.com/roncoa/SmartHome/releases/download/v60beta6/SmartHome_v60beta6.zip  
 e scompattare i files in una cartella nota.
 
 ## Download flash tool 
