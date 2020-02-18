@@ -5,7 +5,7 @@
   * O dispositivi come NodeMCU o Wemos D1, che hanno a bordo un connettore USB 
 
 ## Requisiti software
-* [esptool](https://www.arduino.cc/en/Main/Software) ([configurazione](Arduino-IDE))
+* [esptool](https://github.com/espressif/esptool/releases) ([configurazione](Arduino-IDE))
 
 ## Altri requisiti 
 * Un broker [MQTT](MQTT)
