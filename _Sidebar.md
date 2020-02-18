@@ -1,5 +1,9 @@
 [**Home**](https://github.com/roncoa/SmartHome/wiki)
 
+**SmartHome V6.0**
+- [**V6.0**](v60_main)
+
+
 **Iniziare con SmartHome**
 - [**Requisiti hardware e software**](Requisiti)
 - [**Installazione e configurazione di Arduino IDE**](Arduino-IDE)
