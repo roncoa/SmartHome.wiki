@@ -1,5 +1,5 @@
 ## Download SmartHome 
-- Scaricare l'ultima release di _SmartHome_ (SmartHome_vxx.zip) da https://github.com/roncoa/SmartHome/releases. 
+- Scaricare l'ultima release di _SmartHome V6.0_ (SmartHome_vxx.zip) adesempio https://github.com/roncoa/SmartHome/releases/tag/v60beta6. 
 
 ## Download SmartHome 
 - Scaricare l'ultima release di _SmartHome_ (SmartHome_vxx.zip) da https://github.com/roncoa/SmartHome/releases. 
