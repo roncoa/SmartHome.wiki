@@ -1,8 +1,9 @@
 ## Download SmartHome 
-- Scaricare l'ultima release di _SmartHome V6.0_ (SmartHome_vxx.zip) adesempio https://github.com/roncoa/SmartHome/releases/tag/v60beta6. 
+- Scaricare l'ultima release di _SmartHome V6.0_ (SmartHome_vxx.zip) ad esempio https://github.com/roncoa/SmartHome/releases/download/v60beta6/SmartHome_v60beta6.zip 
 
-## Download SmartHome 
-- Scaricare l'ultima release di _SmartHome_ (SmartHome_vxx.zip) da https://github.com/roncoa/SmartHome/releases. 
+## Download flash tool 
+- Scaricare il tool per il flash da https://github.com/roncoa/SmartHome/blob/master/utility/FlashESP8266.zip 
+
 
 #### Installazione sorgenti SmartHome
 - Scompattare il file SmartHome_vxx.zip in una cartella nota (preferibilmente all'interno dell cartella *sketchbook*,che di solito è in Documenti/Arduino).
