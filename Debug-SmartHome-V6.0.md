@@ -1,5 +1,3 @@
-Per 
-
 Termite version 3.4 - complete setup (332 KiB)
 https://www.compuphase.com/software/termite-3.4.exe
 
