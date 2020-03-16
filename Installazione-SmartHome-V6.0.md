@@ -1,5 +1,5 @@
 # Download files binari di SmartHome V6.0
-- Scaricare l'ultima release di _SmartHome V6.0_ (SmartHome_v60xxxxx.zip) ad esempio https://github.com/roncoa/SmartHome/releases/download/v60beta6/SmartHome_v60beta6.zip  
+- Scaricare l'ultima release di _SmartHome V6.0_ (SmartHome_v60xxxxx.zip) ad esempio https://github.com/roncoa/SmartHome/releases/download/v60beta10/SmartHome_v60beta10.zip  
 - Scompattare i files in una cartella nota.
 
 #  Flash del firmware con tool FlashESP8266.exe
