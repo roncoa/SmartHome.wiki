@@ -3,7 +3,7 @@
 - Scompattare i files in una cartella nota.
 
 #  Flash del firmware con tool FlashESP8266.exe
-- Scaricare il tool per il flash da https://github.com/roncoa/SmartHome/blob/master/utility/FlashESP8266.zip 
+- Scaricare il tool per il flash da https://github.com/roncoa/SmartHome/releases/download/v60beta10/FlashESP8266.zip 
 - Scompattare i files nella cartella dove sono presenti i files .bin del firmware
 - Avviare il file FlashESP8266.exe
 - Selezionare la porta COM
