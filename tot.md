@@ -142,7 +142,7 @@ rete Wi-Fi.
 In pratica è l’identificativo che comparirà nella lista delle reti Wi-Fi
 del vostro router o scanner Wi-Fi.
 
-![](media/image4.jpeg)![](media/image5.png)  
+![](media/image4.jpg)![](media/image5.png)  
 **IP statico:** se abilitato, SmartHome non utilizzerà DHCP per
 l’assegnazione dell’indirizzo IP, ma utilizzerà IP, gateway, subnet e
 dnsip configurati.  
@@ -192,7 +192,7 @@ led che segnala lo stato delle connessioni del dispositivo.
 **I/O: Input PullDown:** Indica se i GPIO utilizzati come ingressi vanno
 connessi ad una resistenza di PullUp o PullDown.
 
-  - ![](media/image7.jpeg)Input PullDown flaggato (resistenza verso
+  - ![](media/image7.jpg)Input PullDown flaggato (resistenza verso
     GND):
     
       - Stato logico H con ingressi a 3v3.
@@ -201,7 +201,7 @@ connessi ad una resistenza di PullUp o PullDown.
 
   - Input PullDown non flaggato (input PullUP) (resistenza verso 3v3):
     
-      - ![](media/image8.jpeg)Stato logico L con ingressi a 3v3.
+      - ![](media/image8.jpg)Stato logico L con ingressi a 3v3.
     
       - Stato logico H con ingressi a GND.
 
@@ -229,7 +229,7 @@ resettato.
 
 **Descrizione bottoni piè pagina:**
 
-![](media/image9.jpeg)
+![](media/image9.jpg)
 
 **<span class="underline">Descrizione nodi:</span>**
 
