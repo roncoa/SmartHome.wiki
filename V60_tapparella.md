@@ -1,4 +1,5 @@
 **Nodo Tapparella:**
+
 Il nodo "***tapparella***" serve per comandare tapparelle,
 serrande, tende, ecc.  
 Ad ogni nodo sono collegati:
