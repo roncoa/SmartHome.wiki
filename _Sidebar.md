@@ -5,14 +5,14 @@
 - [**Installazione**](Installazione-SmartHome-V6.0)
 - [**Configurazione generale**](Configurazione-SmartHome-V6.0)
 - **Configurazione nodi**
-  - [**Tapparella**](v60_tapparella)
-  - [**Interruttore**](v60_interruttore)
-  - [**Impulso**](v60_impulso)
-  - [**Temporizzatore**](v60_temporizzatore)
-  - [**Sensore**](v60_sensore)
-  - [**Power**](v60_power)
-  - [**Termostato**](v60_termostato)
-  - [**Display**](v60_display)
+  - [**Tapparella**](Tapparella-SmartHome-V6.0)
+  - [**Interruttore**](Interruttore-SmartHome-V6.0)
+  - [**Impulso**](Impulso-SmartHome-V6.0)
+  - [**Temporizzatore**](Temporizzatore-SmartHome-V6.0)
+  - [**Sensore**](Sensore-SmartHome-V6.0)
+  - [**Power**](Power-SmartHome-V6.0)
+  - [**Termostato**](Termostato-SmartHome-V6.0)
+  - [**Display**](Display-SmartHome-V6.0)
 - [**Debug**](Debug-SmartHome-V6.0)
 
 **SmartHome V5.0**
