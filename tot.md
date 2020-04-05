@@ -1,7 +1,7 @@
 <table>
 <tbody>
 <tr class="odd">
-<td><img src="media/image1.jpg" style="width:1.89583in;height:1.89583in" /></td>
+<td><img src="./media/image1.jpeg" style="width:1.89583in;height:1.89583in" /></td>
 <td><p><em><strong>SmartHome</strong></em></p>
 <p><strong>Firmware per ESP8266 basato sul protocollo MQTT</strong></p></td>
 </tr>
@@ -120,7 +120,7 @@ Per entrare nella pagina di configurazione, basterà collegarci alla rete
 “SmartHome-XXXXXXXXXXXX” e successivamente aprire su un browser la
 pagina “192.168.4.1”.
 
-![](media/image2.jpg)
+![](./media/image2.jpg)
 
 1)  Rete creata dal dispositivo.
 
@@ -130,7 +130,7 @@ A questo punto possiamo configurare il nostro dispositivo.
 
 **<span class="underline">Configurazioni base:</span>**
 
-![](media/image3.jpg)
+![](./media/image3.jpg)
 
 **Rete Wi-Fi:**
 
@@ -142,7 +142,7 @@ rete Wi-Fi.
 In pratica è l’identificativo che comparirà nella lista delle reti Wi-Fi
 del vostro router o scanner Wi-Fi.
 
-![](media/image4.jpg)![](media/image5.png)  
+![](./media/image4.jpeg)![](./media/image5.png)  
 **IP statico:** se abilitato, SmartHome non utilizzerà DHCP per
 l’assegnazione dell’indirizzo IP, ma utilizzerà IP, gateway, subnet e
 dnsip configurati.  
@@ -157,7 +157,7 @@ utilizzato il valore “8.8.8.8”.
 
 **WEB auth. User e Password:** Autenticazione a protezione della pagina
 web del dispositivo (non la pagina di configurazione).  
-![](media/image6.jpg)  
+![](./media/image6.jpg)  
 Se il campo “password” viene lasciato vuoto, non verrà utilizzata
 l’autenticazione.
 
@@ -192,7 +192,7 @@ led che segnala lo stato delle connessioni del dispositivo.
 **I/O: Input PullDown:** Indica se i GPIO utilizzati come ingressi vanno
 connessi ad una resistenza di PullUp o PullDown.
 
-  - ![](media/image7.jpg)Input PullDown flaggato (resistenza verso
+  - ![](./media/image7.jpeg)Input PullDown flaggato (resistenza verso
     GND):
     
       - Stato logico H con ingressi a 3v3.
@@ -201,7 +201,7 @@ connessi ad una resistenza di PullUp o PullDown.
 
   - Input PullDown non flaggato (input PullUP) (resistenza verso 3v3):
     
-      - ![](media/image8.jpg)Stato logico L con ingressi a 3v3.
+      - ![](./media/image8.jpeg)Stato logico L con ingressi a 3v3.
     
       - Stato logico H con ingressi a GND.
 
@@ -229,7 +229,7 @@ resettato.
 
 **Descrizione bottoni piè pagina:**
 
-![](media/image9.jpg)
+![](./media/image9.jpeg)
 
 **<span class="underline">Descrizione nodi:</span>**
 
@@ -251,7 +251,7 @@ Ad ogni nodo sono collegati:
 Il nodo "***tapparella***" gestisce anche il tempo di salita/discesa e
 la percentuale.
 
-![](media/image10.jpg)  
+![](./media/image10.jpg)  
 Nella modalità di configurazione (“config” o “configAP”) completare i
 campi interessati.  
 I campi fondamentali sono “Topic” e “GPIO Relè SU e GIU”.  
@@ -266,19 +266,19 @@ marcia del motore.
 
 Lo schema elettrico consigliato per il collegamento del motore è questo:
 
-![](media/image11.jpeg)
+![](./media/image11.jpeg)
 
-Una volta premuto il pulsate ![](media/image12.jpeg), il dispositivo si
-riavvierà in modalità “normal”.
+Una volta premuto il pulsate ![](./media/image12.jpeg), il dispositivo
+si riavvierà in modalità “normal”.
 
 **Pagina web nodi:**
 
 In modalità “normal”, si può accedere alla pagina web del dispositivo
 digitando su un web browser il suo indirizzo IP.
 
-![](media/image13.jpg)
+![](./media/image13.jpg)
 
-![](media/image14.jpeg)
+![](./media/image14.jpeg)
 
 **Nodo Interruttore:**
 
@@ -300,7 +300,7 @@ Il nodo " ***interruttore*** " è predisposto a funzionare in qualunque
 situazione, anche in presenza di deviatori/invertitori, mantenendo la
 gestione dello stato.
 
-![](media/image15.jpeg)
+![](./media/image15.jpeg)
 
 Nella modalità di configurazione (“config” o “configAP”) completare i
 campi interessati.  
@@ -309,16 +309,16 @@ Nel campo “Topic” mettere il topic univoco che contraddistingue il
 singolo interruttore da configurate (es. “Interruttore/1P/cucina”).  
 Nel campo GPIO Relè mettere il gpio assegnato al comando del relè.
 
-Una volta premuto il pulsate ![](media/image12.jpeg), il dispositivo si
-riavvierà in modalità “normal”.
+Una volta premuto il pulsate ![](./media/image12.jpeg), il dispositivo
+si riavvierà in modalità “normal”.
 
 **Pagina web nodi:**
 
 In modalità “normal”, si può accedere alla pagina web del dispositivo
 digitando su un web browser il suo indirizzo IP.
 
-![](media/image16.jpeg)  
-![](media/image14.jpeg)
+![](./media/image16.jpeg)  
+![](./media/image14.jpeg)
 
 **Nodo Impulso:**
 
@@ -333,9 +333,9 @@ Al nodo “***impulso***” attiva per 500 millisecondi il relè.
 Può essere abbinato anche un lettore di tag **NFC** e gestisce fino a 25
 tag.
 
-![](media/image17.jpeg)
+![](./media/image17.jpeg)
 
-![](media/image18.jpeg)
+![](./media/image18.jpeg)
 
 Nella modalità di configurazione (“config” o “configAP”) completare i
 campi interessati.  
@@ -344,15 +344,15 @@ Nel campo “Topic” mettere il topic univoco che contraddistingue il
 singolo impulso da configurate (es. “Impulso/cancelletto”).  
 Nel campo GPIO Relè mettere il gpio assegnato al comando del relè.
 
-Una volta premuto il pulsate ![](media/image12.jpeg), il dispositivo si
-riavvierà in modalità “normal”.
+Una volta premuto il pulsate ![](./media/image12.jpeg), il dispositivo
+si riavvierà in modalità “normal”.
 
 **Pagina web nodi:**
 
 In modalità “normal”, si può accedere alla pagina web del dispositivo
 digitando su un web browser il suo indirizzo
-IP.![](media/image19.jpeg)![](media/image20.jpeg)  
-![](media/image14.jpeg)
+IP.![](./media/image19.jpeg)![](./media/image20.jpeg)  
+![](./media/image14.jpeg)
 
 **Nodo Temporizzatore:**
 
@@ -366,7 +366,7 @@ Ad ogni nodo sono collegati:
 Il nodo “***temporizzatore***” attiva il relè per un tempo impostabile
 dall’utente.
 
-![](media/image21.jpeg)
+![](./media/image21.jpeg)
 
 Nella modalità di configurazione (“config” o “configAP”) completare i
 campi interessati.  
@@ -376,16 +376,16 @@ singolo temporizzatore da configurate (es.
 “Temporizzatore/lucescale”).  
 Nel campo GPIO Relè mettere il gpio assegnato al comando del relè.
 
-Una volta premuto il pulsate ![](media/image12.jpeg), il dispositivo si
-riavvierà in modalità “normal”.
+Una volta premuto il pulsate ![](./media/image12.jpeg), il dispositivo
+si riavvierà in modalità “normal”.
 
 **Pagina web nodi:**
 
 In modalità “normal”, si può accedere alla pagina web del dispositivo
 digitando su un web browser il suo indirizzo IP.
 
-![](media/image22.jpeg)  
-![](media/image14.jpeg)
+![](./media/image22.jpeg)  
+![](./media/image14.jpeg)
 
 **Nodo Sensore:**
 
@@ -398,7 +398,7 @@ Ad ogni nodo sono collegati:
 Il nodo "***sensore***" monitora l’ingresso e ne invia lo stato tramite
 MQTT (*topic e payload* configurabili dall’utente).
 
-![](media/image23.jpeg)
+![](./media/image23.jpeg)
 
 Nella modalità di configurazione (“config” o “configAP”) completare i
 campi interessati.  
@@ -415,16 +415,16 @@ l’ingresso del sensore sia alto.
 Nel campo Payload risposta OFF mettere il payload di risposta in caso
 che l’ingresso del sensore sia basso.
 
-Una volta premuto il pulsate ![](media/image12.jpeg), il dispositivo si
-riavvierà in modalità “normal”.
+Una volta premuto il pulsate ![](./media/image12.jpeg), il dispositivo
+si riavvierà in modalità “normal”.
 
 **Pagina web nodi:**
 
 In modalità “normal”, si può accedere alla pagina web del dispositivo
 digitando su un web browser il suo indirizzo IP.
 
-![](media/image24.jpeg)  
-![](media/image14.jpeg)
+![](./media/image24.jpeg)  
+![](./media/image14.jpeg)
 
 **Nodo Power:**
 
@@ -436,7 +436,7 @@ Sono utilizzabili i PZEM004 V1 e V3, prese BlitzWolf e SonoffPOW.
 Il nodo "***power*** " invia tramite MQTT i dati istantanei letti e uno
 storico giornaliero/settimanale/mensile.
 
-![](media/image25.jpeg)
+![](./media/image25.jpeg)
 
 Nella modalità di configurazione (“config” o “configAP”) completare i
 campi interessati.  
@@ -449,15 +449,15 @@ BlitzWolf o Sonoff POW).
 Nel caso di PZEM004 o PZEM004 V3, nel campo GPIO RX-TX mettere i gpio
 interessati.
 
-Una volta premuto il pulsate ![](media/image12.jpeg), il dispositivo si
-riavvierà in modalità “normal”.
+Una volta premuto il pulsate ![](./media/image12.jpeg), il dispositivo
+si riavvierà in modalità “normal”.
 
 **Pagina web nodi:**
 
 In modalità “normal”, si può accedere alla pagina web del dispositivo
 digitando su un web browser il suo indirizzo
-IP.![](media/image26.jpeg)  
-![](media/image14.jpeg)
+IP.![](./media/image26.jpeg)  
+![](./media/image14.jpeg)
 
 **Nodo Termostato:**
 
@@ -478,7 +478,7 @@ Il nodo “***termostato***” può visualizzare la temperatura/umidità e lo
 stato su un display OLED SSD1306 e può funzionare in modalità manuale,
 automatico o cronotermostato.
 
-![](media/image27.jpeg)
+![](./media/image27.jpeg)
 
 Nella modalità di configurazione (“config” o “configAP”) completare i
 campi interessati.  
@@ -496,16 +496,16 @@ un display OLED SDD1306.
 I campi GPIO Bottone, Più e Meno, se abilitati pilotano dei pulsanti per
 il controllo del termostato attraverso il display.
 
-Una volta premuto il pulsate ![](media/image12.jpeg), il dispositivo si
-riavvierà in modalità “normal”.
+Una volta premuto il pulsate ![](./media/image12.jpeg), il dispositivo
+si riavvierà in modalità “normal”.
 
 **Pagina web nodi:**
 
 In modalità “normal”, si può accedere alla pagina web del dispositivo
 digitando su un web browser il suo indirizzo IP.
 
-![](media/image28.jpeg)  
-![](media/image14.jpeg)
+![](./media/image28.jpeg)  
+![](./media/image14.jpeg)
 
 **Nodo Display:**
 
@@ -516,7 +516,7 @@ Ad ogni nodo sono collegati:
 
 Con il nodo "***display***" possiamo visualizzare 4 righe a piacere su
 un display OLED SSD1306.  
-![](media/image29.jpeg)
+![](./media/image29.jpeg)
 
 Nella modalità di configurazione (“config” o “configAP”) completare i
 campi interessati.  
@@ -526,13 +526,13 @@ Nel campo “Topic” mettere il topic univoco che contraddistingue il
 singolo display da configurate (es. “Display/info”).  
 I campi Addr. I2C, GPIO SDA e SCL, Più e Meno, servono per configurare
 un display OLED SDD1306.  
-Una volta premuto il pulsate ![](media/image12.jpeg), il dispositivo si
-riavvierà in modalità “normal”.
+Una volta premuto il pulsate ![](./media/image12.jpeg), il dispositivo
+si riavvierà in modalità “normal”.
 
 **Pagina web nodi:**
 
 In modalità “normal”, si può accedere alla pagina web del dispositivo
 digitando su un web browser il suo indirizzo IP.
 
-![](media/image30.jpeg)  
-![](media/image14.jpeg)
+![](./media/image30.jpeg)  
+![](./media/image14.jpeg)
