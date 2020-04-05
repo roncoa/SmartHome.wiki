@@ -35,7 +35,7 @@
       - Selezionare dalla tendina “Firmware” il file
         “SmartHome\_v60beta10.ino.XMB.bin” specifico del vostro
         dispositivo (es. per Wemos D1mini (4M) -\>
-        “SmartHome\_v60beta10.ino.4MB.bin”).
+        “SmartHome\_v60beta11.ino.4MB.bin”).
     
       - Premere sul tasto “Flash” ed attendere la fine del processo.
 
