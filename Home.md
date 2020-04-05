@@ -1,7 +1,7 @@
 <table>
 <tbody>
 <tr class="odd">
-<td><img src="./media/image1.jpeg" style="width:100px;height:100px" /></td>
+<td><img src="./media/image1.jpeg" style="width:100;height:100" /></td>
 <td><p><em><strong>SmartHome</strong></em></p>
 <p><strong>Firmware per ESP8266 basato sul protocollo MQTT</strong></p></td>
 </tr>
