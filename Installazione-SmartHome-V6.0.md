@@ -1,8 +1,8 @@
 **Download del firmware:**
 
   - Scaricare l’ultima release di SmartHome V6.0
-    (SmartHome\_v60xxxxx.zip) ad esempio
-    <https://github.com/roncoa/SmartHome/releases/download/v60beta11/SmartHome_v60beta11.zip>
+    (SmartHome\_v60xxxxx.zip) all'indirizzo
+    <https://github.com/roncoa/SmartHome/releases/latest>
 
   - Scompattare i file in una cartella nota.
 
@@ -33,9 +33,9 @@
   - Caricare il firmware:
     
       - Selezionare dalla tendina “Firmware” il file
-        “SmartHome\_v60beta10.ino.XMB.bin” specifico del vostro
+        “SmartHome\_v60xxxxXX.ino.XMB.bin” specifico del vostro
         dispositivo (es. per Wemos D1mini (4M) -\>
-        “SmartHome\_v60beta11.ino.4MB.bin”).
+        “SmartHome\_v60xxxxXX.ino.4MB.bin”).
     
       - Premere sul tasto “Flash” ed attendere la fine del processo.
 
