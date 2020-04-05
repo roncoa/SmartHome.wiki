@@ -1,24 +1,49 @@
-# Download files binari di SmartHome V6.0
-- Scaricare l'ultima release di _SmartHome V6.0_ (SmartHome_v60xxxxx.zip) ad esempio https://github.com/roncoa/SmartHome/releases/download/v60beta10/SmartHome_v60beta10.zip  
-- Scompattare i files in una cartella nota.
+**<span class="underline">Installazione:</span>**
 
-#  Flash del firmware con tool FlashESP8266.exe
-- Scaricare il tool per il flash da https://github.com/roncoa/SmartHome/releases/download/v60beta10/FlashESP8266.zip 
-- Scompattare i files nella cartella dove sono presenti i files .bin del firmware
-- Avviare il file FlashESP8266.exe
-- Selezionare la porta COM
-- Selezionare il file del firmware specifico del vostro device
-- Fremere il tasto "flash"
+**Download del firmware:**
 
-#  Flash del firmware con esptool
-- Se non si dispone di una copia installata di Python 2.x o 3.x, scaricarla e installarla https://www.python.org/
-- Scaricare il codice sorgente di Esptool da https://github.com/espressif/esptool/releases in una cartella conosciuta e installare Esptool con il comando  
-```
-setup.py install
-```
-- Caricare il file del firmware con il seguente comando:
-```
-esptool.py --port COMx write_flash 0x0 imageXM.bin
-```
-dove "imageXM.bin" e' il file specifico del vostro device
+  - Scaricare l’ultima release di SmartHome V6.0
+    (SmartHome\_v60xxxxx.zip) ad esempio
+    <https://github.com/roncoa/SmartHome/releases/download/v60beta11/SmartHome_v60beta11.zip>
 
+  - Scompattare i file in una cartella nota.
+
+**Download del tool FlashESP8266:**
+
+  - Scaricare il tool per il flash da
+    <https://github.com/roncoa/SmartHome/blob/master/utility/FlashESP8266.zip>
+
+  - Scompattare i file nella cartella dove sono presenti i file .bin del
+    firmware
+
+**Flash del firmware con il tool FlashESP8266:**
+
+  - Aprire la cartella creata precedentemente.
+
+  - Avviare il file FlashESP8266.exe
+
+  - Selezionare la porta COM dalla tendina “COM-Port”.
+
+  - (Opzionale ma consigliato) Cancellare la memoria del dispositivo:
+    
+      - Selezionare dalla tendina “Firmware” il file “blank\_XMB.bin”
+        specifico del vostro dispositivo (es. per Wemos D1mini (4M) -\>
+        “blank\_4MB.bin”).
+    
+      - Premere sul tasto “Flash” ed attendere la fine del processo.
+
+  - Caricare il firmware:
+    
+      - Selezionare dalla tendina “Firmware” il file
+        “SmartHome\_v60beta10.ino.XMB.bin” specifico del vostro
+        dispositivo (es. per Wemos D1mini (4M) -\>
+        “SmartHome\_v60beta10.ino.4MB.bin”).
+    
+      - Premere sul tasto “Flash” ed attendere la fine del processo.
+
+  - Per i dispositivi senza circuito di reset (come per esempio ESP-01)
+    occorre effettuare un riavvio togliendo e rimettendo l’alimentazione
+    o mettendo il pin RST a GND.
+
+> Piccolo video dimostrativo:
+> <https://www.youtube.com/watch?v=cC65IcN-Zb4&t>
