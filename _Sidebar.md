@@ -1,19 +1,20 @@
 [**Home**](https://github.com/roncoa/SmartHome/wiki)
 
 **SmartHome V6.0**
-- [**V6.0**](SmartHome_V60)
+- [**V6.0**](SmartHome-V6.0)
 - [**Requisiti hardware e software**](Requisiti-hardware-e-software-SmartHome-V6.0)
 - [**Backup/restore firmware**](backup-restore-ESP8266-firmware)
 - [**Installazione**](Installazione-SmartHome-V6.0)
 - [**Configurazione**](Configurazione-SmartHome-V6.0)
 - [**Debug**](Debug-SmartHome-V6.0)
-- [**Debug**](v60_tapparella)
-- [**Debug**](v60_interruttore)
-- [**Debug**](v60_impulso)
-- [**Debug**](v60_tapparella)
-- [**Debug**](v60_tapparella)
-- [**Debug**](v60_tapparella)
-
+- [**Tapparella**](v60_tapparella)
+- [**Interruttore**](v60_interruttore)
+- [**Impulso**](v60_impulso)
+- [**Temporizzatore**](v60_temporizzatore)
+- [**Sensore**](v60_sensore)
+- [**Power**](v60_power)
+- [**Termostato**](v60_termostato)
+- [**Display**](v60_display)
 
 
 **SmartHome V5.0**
