@@ -1,5 +1,3 @@
-**<span class="underline">Installazione:</span>**
-
 **Download del firmware:**
 
   - Scaricare l’ultima release di SmartHome V6.0
