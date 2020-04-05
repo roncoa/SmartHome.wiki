@@ -30,20 +30,18 @@
   - [**Termostato**](Tool_Termostato)
   - [**Sensore**](Tool_Sensore)
 - [**Caricaremento sul dispositivo**](Upload_firmware)
-
-**Nodi SmartHome**
-- [**Tapparella**](Tapparella)
-- [**Interruttore**](Interruttore)
-- [**Impulso**](Impulso)
-- [**Temporizzatore**](Temporizzatore)
-- [**Termostato**](Termostato)
-- [**Sensore**](Sensore)  
-
-**Integrazione Home assistant**
-- [**MQTT auto discovery**](HA_discovery) 
-- [**Configurazione manuale**](HA_yaml) 
-  - [**Tapparella**](HA_Tapparella)
-  - [**Interruttore**](HA_Interruttore)
-  - [**Impulso**](HA_Impulso)
-  - [**Temporizzatore**](HA_Temporizzatore)
-  - [**Termostato**](HA_Termostato)
+- **Nodi SmartHome**
+  - [**Tapparella**](Tapparella)
+  - [**Interruttore**](Interruttore)
+  - [**Impulso**](Impulso)
+  - [**Temporizzatore**](Temporizzatore)
+  - [**Termostato**](Termostato)
+  - [**Sensore**](Sensore)  
+- **Integrazione Home assistant**
+  - [**MQTT auto discovery**](HA_discovery) 
+  - [**Configurazione manuale**](HA_yaml) 
+    - [**Tapparella**](HA_Tapparella)
+    - [**Interruttore**](HA_Interruttore)
+    - [**Impulso**](HA_Impulso)
+    - [**Temporizzatore**](HA_Temporizzatore)
+    - [**Termostato**](HA_Termostato)
