@@ -4,7 +4,6 @@
 - [**Requisiti hardware e software**](Requisiti-hardware-e-software-SmartHome-V6.0)
 - [**Installazione**](Installazione-SmartHome-V6.0)
 - [**Configurazione**](Configurazione-SmartHome-V6.0)
-- [**Debug**](Debug-SmartHome-V6.0)
 - [**Tapparella**](v60_tapparella)
 - [**Interruttore**](v60_interruttore)
 - [**Impulso**](v60_impulso)
@@ -13,7 +12,7 @@
 - [**Power**](v60_power)
 - [**Termostato**](v60_termostato)
 - [**Display**](v60_display)
-
+- [**Debug**](Debug-SmartHome-V6.0)
 
 **SmartHome V5.0**
 - [**Requisiti hardware e software**](Requisiti)
