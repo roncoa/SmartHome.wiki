@@ -7,6 +7,14 @@
 - [**Installazione**](Installazione-SmartHome-V6.0)
 - [**Configurazione**](Configurazione-SmartHome-V6.0)
 - [**Debug**](Debug-SmartHome-V6.0)
+- [**Debug**](v60_tapparella)
+- [**Debug**](v60_interruttore)
+- [**Debug**](v60_impulso)
+- [**Debug**](v60_tapparella)
+- [**Debug**](v60_tapparella)
+- [**Debug**](v60_tapparella)
+
+
 
 **SmartHome V5.0**
 - [**Requisiti hardware e software**](Requisiti)
