@@ -1,4 +1,235 @@
+<table>
+<tbody>
+<tr class="odd">
+<td><img src="./media/image1.jpeg" style="width:1.89583in;height:1.89583in" /></td>
+<td><p><em><strong>SmartHome</strong></em></p>
+<p><strong>Firmware per ESP8266 basato sul protocollo MQTT</strong></p></td>
+</tr>
+</tbody>
+</table>
 
+***SmartHome*** è un firmware per dispositivi basati sul
+microcontrollore ***ESP8266*** con lo scopo di realizzare moduli
+domotici a basso costo per rendere "*intelligente*" la casa.
+
+La logica del progetto è divisa in nodi ed ogni nodo ha la propria
+logica di funzionamento e gestisce i **GPIO** (ingressi ed uscite) ad
+esso collegati.
+
+I nodi sono: nodo <span class="underline">tapparella</span>,
+<span class="underline">interruttore</span>,
+<span class="underline">impulso</span>,
+<span class="underline">temporizzatore,</span>
+<span class="underline">sensore</span>,
+<span class="underline">power</span>,
+<span class="underline">termostato</span> e
+<span class="underline">display</span>.
+
+Su ogni singolo ***ESP8266***, si possono caricare più nodi, anche non
+dello stesso tipo, basta che abbiano tutti un *topic* diverso (ad
+esempio: "*Tapparella/sala*", "*Tapparella/cucina*",
+"*Interruttore/sala*", ecc.).
+
+Ogni nodo comunica attraverso il protocollo **MQTT** con il broker, che
+può essere locale (LAN) o remoto (internet).
+
+Per interagire con i singoli nodi (contraddistinti da un *topic*
+**MQTT** univoco), bisogna inviargli specifici comandi. In questo modo
+gli facciamo compiere operazioni specifiche oppure possiamo interrogarlo
+per avere informazioni come per esempio lo stato. Il nodo risponderà sul
+topic "*TopicNodo/ack*".
+
+Tutti i nodi sono gestibili attraverso l’***<span class="underline">app
+Android</span>*** dedicata (scaricabile dal Google Play store) oppure
+attraverso HUB personali come per esempio
+***<span class="underline">Home Assistant</span>***.
+
+Progetto su GitHub: <https://github.com/roncoa/SmartHome>  
+Ultima
+release: [https://github.com/roncoa/SmartHome/Relèases/latest](https://github.com/roncoa/SmartHome/releases/latest)  
+Wiki: <https://github.com/roncoa/SmartHome/wiki>  
+APP
+Android: <https://play.google.com/store/apps/details?id=roncoa.SmartHome>  
+Canale
+YouTube: <https://www.youtube.com/channel/UCH0nHGMIiRXIqrjvXte5OcA>  
+Gruppo Facebook: <https://www.facebook.com/groups/SmartHome.roncoa>  
+Gruppo Telegram: <https://t.me/joinchat/HDit8BbtVrId4Xh89_gBqw>  
+Forum HassioHelp: <https://forum.hassiohelp.eu/t/smarthome-by-at-roncoa>
+
+**<span class="underline">Installazione:</span>**
+
+**Download del firmware:**
+
+  - Scaricare l’ultima release di SmartHome V6.0
+    (SmartHome\_v60xxxxx.zip) ad esempio
+    <https://github.com/roncoa/SmartHome/releases/download/v60beta11/SmartHome_v60beta11.zip>
+
+  - Scompattare i file in una cartella nota.
+
+**Download del tool FlashESP8266:**
+
+  - Scaricare il tool per il flash da
+    <https://github.com/roncoa/SmartHome/blob/master/utility/FlashESP8266.zip>
+
+  - Scompattare i file nella cartella dove sono presenti i file .bin del
+    firmware
+
+**Flash del firmware con il tool FlashESP8266:**
+
+  - Aprire la cartella creata precedentemente.
+
+  - Avviare il file FlashESP8266.exe
+
+  - Selezionare la porta COM dalla tendina “COM-Port”.
+
+  - (Opzionale ma consigliato) Cancellare la memoria del dispositivo:
+    
+      - Selezionare dalla tendina “Firmware” il file “blank\_XMB.bin”
+        specifico del vostro dispositivo (es. per Wemos D1mini (4M) -\>
+        “blank\_4MB.bin”).
+    
+      - Premere sul tasto “Flash” ed attendere la fine del processo.
+
+  - Caricare il firmware:
+    
+      - Selezionare dalla tendina “Firmware” il file
+        “SmartHome\_v60beta10.ino.XMB.bin” specifico del vostro
+        dispositivo (es. per Wemos D1mini (4M) -\>
+        “SmartHome\_v60beta10.ino.4MB.bin”).
+    
+      - Premere sul tasto “Flash” ed attendere la fine del processo.
+
+  - Per i dispositivi senza circuito di reset (come per esempio ESP-01)
+    occorre effettuare un riavvio togliendo e rimettendo l’alimentazione
+    o mettendo il pin RST a GND.
+
+> Piccolo video dimostrativo:
+> <https://www.youtube.com/watch?v=cC65IcN-Zb4&t>
+
+**<span class="underline">Istruzioni primo avvio (modalità
+“*configAP”*):</span>**
+
+Dopo aver caricato con successo il firmware e resettato il dispositivo,
+al primo avvio *SmarHome* partirà in modalità “***configAP”***.
+
+In modalità “***configAP”,*** il dispositivo creerà una propria rete
+Wi-Fi nominata “SmartHome-XXXXXXXXXXXX” (dove “XXXXXXXXXXXX” è il
+MacAddress del dispositivo).
+
+Per entrare nella pagina di configurazione, basterà collegarci alla rete
+“SmartHome-XXXXXXXXXXXX” e successivamente aprire su un browser la
+pagina “192.168.4.1”.
+
+![](./media/image2.jpg)
+
+1)  Rete creata dal dispositivo.
+
+2)  Indirizzo pagina di prima configurazione.
+
+A questo punto possiamo configurare il nostro dispositivo.
+
+**<span class="underline">Configurazioni base:</span>**
+
+![](./media/image3.jpg)
+
+**Rete Wi-Fi:**
+
+**SSID e Password:** dati della rete Wi-Fi sulla quale funzionerà
+SmartHome.
+
+**Host Name:** Nome identificativo del dispositivo all’interno della
+rete Wi-Fi.  
+In pratica è l’identificativo che comparirà nella lista delle reti Wi-Fi
+del vostro router o scanner Wi-Fi.
+
+![](./media/image4.jpeg)![](./media/image5.png)  
+**IP statico:** se abilitato, SmartHome non utilizzerà DHCP per
+l’assegnazione dell’indirizzo IP, ma utilizzerà IP, gateway, subnet e
+dnsip configurati.  
+Se ci dovessero essere errori nei valori configurati, SmartHome
+utilizzerà DHCP.
+
+**IP, gateway, subnet e dnsip:** Dati utilizzati in caso di IP
+statico.  
+Se il campo “subnet” viene lasciato vuoto, verrà utilizzato il valore
+“255.255.255.0”, se il campo “dnsip” viene lasciato vuoto, verrà
+utilizzato il valore “8.8.8.8”.
+
+**WEB auth. User e Password:** Autenticazione a protezione della pagina
+web del dispositivo (non la pagina di configurazione).  
+![](./media/image6.jpg)  
+Se il campo “password” viene lasciato vuoto, non verrà utilizzata
+l’autenticazione.
+
+**MQTT:**
+
+**mqtt server, mqtt user, mqtt password e mqtt port:** Dati del broker
+MQTT utilizzato.  
+Se il campo “mqtt server” viene lasciato vuoto, non verranno effettuati
+tentativi di connessione a MQTT.
+
+**will topic:** Topic sul quale verrà pubblicato lo stato (“online” o
+“offline”) del dispositivo. Coincide con il LWT.
+
+**Home Assistant auto discovery:** Abilita il riconoscimento automatico
+dei nodi in Home Assistant.
+
+**Configurazione hardware:**
+
+**GPIO config:** Se abilitato, collegando a GND il GPIO configurato per
+almeno 10 secondi, il dispositivo verrà resettato e si avvierà in
+modalità “configAP”.
+
+**GPIO Status led:** se abilitato, il GPIO configurato va connesso ad un
+led che segnala lo stato delle connessioni del dispositivo.
+
+  - 2 lampeggi - reti (Wi-Fi + MQTT) OK.
+
+  - 3 lampeggi - errore MQTT + Wi-Fi OK.
+
+  - 4 lampeggi – errore Wi-Fi.
+
+**I/O: Input PullDown:** Indica se i GPIO utilizzati come ingressi vanno
+connessi ad una resistenza di PullUp o PullDown.
+
+  - ![](./media/image7.jpeg)Input PullDown flaggato (resistenza verso
+    GND):
+    
+      - Stato logico H con ingressi a 3v3.
+    
+      - Stato logico L con ingressi a GND.
+
+  - Input PullDown non flaggato (input PullUP) (resistenza verso 3v3):
+    
+      - ![](./media/image8.jpeg)Stato logico L con ingressi a 3v3.
+    
+      - Stato logico H con ingressi a GND.
+
+**I/O: Inversione Output:** Inverte la logica di funzionamento delle
+uscite.  
+Inversione Output flaggato: logica uscite invertita.  
+Inversione Output non flaggato: logica uscite normale.
+
+**Debug Serial, Serial1, Telnet:** Indica dove viene pubblicato i debug
+di funzionamento del dispositivo.
+
+  - Serial – su TX0
+
+  - Serial1 – su TX1
+
+  - Telnet – su Telnet (porta 23)
+
+**Tempo Reboot:** Tempo (in secondo) trascorso il quale, in mancanza di
+connessioni, il dispositivo viene resettato.  
+Se il “Tempo Reboot” viene lasciato a “0”, il dispositivo non viene mai
+resettato.
+
+**Reset giornaliero:** Se abilitato, il dispositivo viene resettato ogni
+24 ore dall’avvio.
+
+**Descrizione bottoni piè pagina:**
+
+![](./media/image9.jpeg)
 
 **<span class="underline">Descrizione nodi:</span>**
 
