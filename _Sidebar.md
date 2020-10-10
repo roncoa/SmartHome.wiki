@@ -1,6 +1,6 @@
 [**Home**](https://github.com/roncoa/SmartHome/wiki)
 
-**SmartHome V6.0**
+**SmartHome**
 - [**Requisiti hardware e software**](Requisiti-hardware-e-software-SmartHome-V6.0)
 - [**Installazione**](Installazione-SmartHome-V6.0)
 - [**Configurazione generale**](Configurazione-SmartHome-V6.0)
