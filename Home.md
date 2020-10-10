@@ -22,8 +22,10 @@ I nodi sono: nodo <span class="underline">tapparella</span>,
 <span class="underline">temporizzatore,</span>
 <span class="underline">sensore</span>,
 <span class="underline">power</span>,
-<span class="underline">termostato</span> e
-<span class="underline">display</span>.
+<span class="underline">termostato</span>,
+<span class="underline">display</span>,
+<span class="underline">IR</span> e
+<span class="underline">LED</span>.
 
 Su ogni singolo ***ESP8266***, si possono caricare più nodi, anche non
 dello stesso tipo, basta che abbiano tutti un *topic* diverso (ad
