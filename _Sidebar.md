@@ -13,7 +13,7 @@
   - [**Power**](Power-SmartHome-V6.0)
   - [**Termostato**](Termostato-SmartHome-V6.0)
   - [**Display**](Display-SmartHome-V6.0)
-  - [**Display**](IR-SmartHome-V7.0)
-  - [**Display**](LED-SmartHome-V7.0)
+  - [**IR**](IR-SmartHome-V7.0)
+  - [**LED**](LED-SmartHome-V7.0)
 - [**Debug**](Debug-SmartHome-V6.0)
 
