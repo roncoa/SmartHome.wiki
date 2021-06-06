@@ -7,7 +7,7 @@ cover:
     payload_close: "giu"
     payload_stop: "stop"
     position_topic: "Tapparella/1/ack"
-    value_template: "{{value_json.PERCENTUALE}}"
+    position_template: "{{value_json.PERCENTUALE}}"
     set_position_topic: "Tapparella/1"
     set_position_template: "%={{position}}"
     state_topic: "Tapparella/1/ack"
