@@ -56,4 +56,3 @@ Canale
 YouTube: <https://www.youtube.com/channel/UCH0nHGMIiRXIqrjvXte5OcA>  
 Gruppo Facebook: <https://www.facebook.com/groups/SmartHome.roncoa>  
 Gruppo Telegram: <https://t.me/joinchat/HDit8BbtVrId4Xh89_gBqw>  
-Forum HassioHelp: <https://forum.hassiohelp.eu/t/smarthome-by-at-roncoa>
